@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kantin Pixel — Katalog Game PC Original &amp; Paket Bundle Steam</title>
+  <meta name="description" content="Katalog resmi Kantin Pixel. Jelajahi 300+ game PC & Steam original, cek ranking Tier S-D, bandingkan harga bundle hemat, dan checkout langsung via Shopee Kantin Pixel." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#080A10',
+            surface: '#111522',
+            surfaceHover: '#181E30',
+            borderDark: '#1F273D',
+            pixelBlue: '#38BDF8',
+            pixelGold: '#FBBF24',
+            shopee: '#EE4D2D',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #080A10;
+      color: #F1F5F9;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #080A10; }
+    ::-webkit-scrollbar-thumb { background: #1F273D; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #334155; }
+    .hero-grid {
+      background-image:
+        radial-gradient(circle at 20% 25%, rgba(56, 189, 248, 0.14), transparent 45%),
+        radial-gradient(circle at 80% 30%, rgba(251, 191, 36, 0.14), transparent 45%),
+        radial-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+    }
+    .dpad-glow {
+      filter: drop-shadow(-4px 0 12px rgba(56, 189, 248, 0.45)) drop-shadow(4px 0 12px rgba(251, 191, 36, 0.45));
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-sky-500 selection:text-slate-950">
+
+  <!-- TOAST -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="if(event.target===this) closeModal()">
+    <div id="product-modal-body" class="bg-surface border border-borderDark rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-borderDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#/" onclick="navigateTo('/')" class="flex items-center gap-3 shrink-0 group">
+        <div id="nav-logo-box" class="w-10 h-10 rounded-xl bg-black border border-slate-800 flex items-center justify-center p-1 shadow-lg"></div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="nav-store-name" class="font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-sky-300 via-white to-amber-300 bg-clip-text text-transparent uppercase">KANTIN PIXEL</span>
+            <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30">OFFICIAL CATALOG</span>
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+        <a href="#/" data-nav="/" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-surface transition">Home</a>
+        <a href="#/katalog" data-nav="/katalog" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-surface transition">Katalog Game</a>
+        <a href="#/genre" data-nav="/genre" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-surface transition">Genre</a>
+        <a href="#/ranking" data-nav="/ranking" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-surface transition">Ranking</a>
+        <a href="#/bundle" data-nav="/bundle" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-surface transition">Bundle</a>
+        <a href="#/kontak" data-nav="/kontak" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-surface transition">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a id="nav-shopee-btn" href="https://shopee.co.id/kantinpixel" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-shopee hover:bg-orange-600 text-white text-xs font-bold shadow-lg shadow-orange-600/20 transition">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 0-4 4H5a1 1 0 0 0-1 1.07l1.1 13A2 2 0 0 0 7.09 22h9.82a2 2 0 0 0 1.99-1.93l1.1-13A1 1 0 0 0 19 6h-3a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2h-4a2 2 0 0 1 2-2z"/></svg>
+          <span>Shopee Store</span>
+        </a>
+        <button onclick="quickFocusSearch()" title="Cari Game" class="p-2 rounded-lg bg-surface border border-borderDark text-slate-300 hover:text-white hover:border-slate-600 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+        <a href="#/admin" onclick="navigateTo('/admin')" class="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface hover:bg-surfaceHover border border-borderDark text-xs font-semibold text-slate-300 hover:text-white transition">
+          <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          <span id="nav-admin-label">Admin</span>
+        </a>
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg bg-surface border border-borderDark text-slate-300">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-borderDark bg-surface px-4 py-3 space-y-1 text-sm">
+      <a href="#/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-obsidian">Home</a>
+      <a href="#/katalog" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-obsidian">Katalog Game</a>
+      <a href="#/genre" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-obsidian">Genre</a>
+      <a href="#/ranking" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-obsidian">Ranking</a>
+      <a href="#/bundle" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-obsidian">Bundle</a>
+      <a href="#/kontak" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-obsidian">Kontak</a>
+      <a href="https://shopee.co.id/kantinpixel" target="_blank" rel="noopener" class="block px-3 py-2 rounded-lg bg-shopee/20 text-orange-300 font-bold">Buka Shopee Kantin Pixel ↗</a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="app-root" class="flex-1"></main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-borderDark bg-surface/60 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div id="footer-logo-box" class="w-8 h-8 rounded-lg bg-black border border-slate-800 flex items-center justify-center p-1"></div>
+            <span id="footer-store-name" class="font-extrabold text-white uppercase tracking-wide">Kantin Pixel</span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Katalog resmi game PC &amp; Steam original. Dilengkapi sistem ranking Tier S–D, perbandingan harga satuan maupun paket bundle hemat, dan transaksi aman melalui Shopee.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">Navigasi Katalog</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#/katalog" class="hover:text-white transition">Semua Katalog Game (300+)</a></li>
+            <li><a href="#/genre" class="hover:text-white transition">Jelajahi Berdasarkan Genre</a></li>
+            <li><a href="#/ranking" class="hover:text-white transition">Top Games Ranking (Tier S–D)</a></li>
+            <li><a href="#/bundle" class="hover:text-white transition">Paket Bundle Hemat</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">Toko Resmi &amp; Bantuan</h4>
+          <p class="text-sm text-slate-400 mb-3">Checkout otomatis di Shopee Official atau konsultasi spesifikasi via WhatsApp.</p>
+          <div class="flex flex-wrap gap-2">
+            <a id="footer-shopee-link" href="https://shopee.co.id/kantinpixel" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-shopee hover:bg-orange-600 text-white text-xs font-bold transition">
+              <span>Shopee: shopee.co.id/kantinpixel</span>
+            </a>
+            <a id="footer-wa-link" href="https://wa.me/628777404816" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+              <span>WA: <span id="footer-wa-display">08777404816</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-borderDark mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 <span id="footer-copy-name">Kantin Pixel</span>. Hak Cipta Dilindungi.</p>
+        <p id="footer-branch-info">Toko Resmi: Pusat - Kantin Pixel</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. LOGO D-PAD PIKSEL PROFIL KANTIN PIXEL (BIRU ES -> EMAS HANGAT)
+    // =========================================================================
+    function getPixelDpadSVG(sizeClass = "w-full h-full") {
+      return `
+        <svg viewBox="0 0 64 64" class="${sizeClass} dpad-glow" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+          <defs>
+            <linearGradient id="kpDpadGrad" x1="0%" y1="35%" x2="100%" y2="65%">
+              <stop offset="0%" stop-color="#93C5FD"/>
+              <stop offset="45%" stop-color="#E2E8F0"/>
+              <stop offset="100%" stop-color="#FCD34D"/>
+            </linearGradient>
+            <linearGradient id="kpInnerGrad" x1="0%" y1="35%" x2="100%" y2="65%">
+              <stop offset="0%" stop-color="#DBEAFE"/>
+              <stop offset="50%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#FEF3C7"/>
+            </linearGradient>
+          </defs>
+          <!-- Outer Pixel Cross -->
+          <path d="M24 10h16v14h14v16H40v14H24V40H10V24h14V10z" fill="url(#kpDpadGrad)"/>
+          <!-- Inner Pixel Bevel -->
+          <path d="M26 12h12v14h14v12H38v14H26V38H12V26h14V12z" fill="url(#kpInnerGrad)" opacity="0.88"/>
+          <!-- Center Square -->
+          <rect x="28" y="28" width="8" height="8" fill="#94A3B8" opacity="0.45"/>
+          <rect x="29" y="29" width="6" height="6" fill="#CBD5E1" opacity="0.7"/>
+          <!-- Up Arrow -->
+          <polygon points="32,15 28,21 36,21" fill="#64748B" opacity="0.6"/>
+          <!-- Down Arrow -->
+          <polygon points="32,49 28,43 36,43" fill="#B45309" opacity="0.55"/>
+          <!-- Left Arrow -->
+          <polygon points="15,32 21,28 21,36" fill="#0284C7" opacity="0.6"/>
+          <!-- Right Arrow -->
+          <polygon points="49,32 43,28 43,36" fill="#D97706" opacity="0.6"/>
+          <!-- Blue Sparkles (Left) -->
+          <rect x="12" y="13" width="2" height="6" fill="#93C5FD"/>
+          <rect x="10" y="15" width="6" height="2" fill="#93C5FD"/>
+          <rect x="18" y="11" width="2" height="2" fill="#BAE6FD"/>
+          <rect x="14" y="49" width="2" height="6" fill="#93C5FD"/>
+          <rect x="12" y="51" width="6" height="2" fill="#93C5FD"/>
+          <rect x="10" y="45" width="2" height="2" fill="#BAE6FD"/>
+          <!-- Gold Sparkles (Right) -->
+          <rect x="49" y="9" width="2" height="6" fill="#FDE68A"/>
+          <rect x="47" y="11" width="6" height="2" fill="#FDE68A"/>
+          <rect x="53" y="18" width="2" height="2" fill="#FCD34D"/>
+          <rect x="53" y="45" width="2" height="6" fill="#FDE68A"/>
+          <rect x="51" y="47" width="6" height="2" fill="#FDE68A"/>
+          <rect x="46" y="53" width="2" height="2" fill="#FCD34D"/>
+        </svg>
+      `;
+    }
+
+    // =========================================================================
+    // 2. DATASET LENGKAP 304 PRODUK KANTIN PIXEL (100% STEAM / WEB COVERS)
+    // Format: [row, title, genre, type, bundlePrice, minPrice, r, p, t, appId, status, prices, customImg]
+    // =========================================================================
+    const DEFAULT_SETTINGS = {
+      storeName: "Kantin Pixel",
+      storeTagline: "Temukan Game PC & Steam Original Favoritmu.",
+      storeSubtitle: "Jelajahi 300+ katalog game digital PC, cek ranking Tier S–D, bandingkan harga satuan & bundle hemat, lalu checkout langsung di Shopee Kantin Pixel.",
+      shopeeUrl: "https://shopee.co.id/kantinpixel",
+      whatsappNumber: "628777404816",
+      whatsappDisplay: "08777404816",
+      branchName: "Pusat - Kantin Pixel",
+      weights: { rating: 0.35, popularity: 0.35, playtime: 0.30 },
+      tiers: { S: 88.0, A: 75.0, B: 60.0, C: 40.0 }
+    };
+
+    const RAW_GAMES = [
+      [1,"Stardew Valley Complete Game","Simulation & Strategy","s",null,15000,98,98,95,413150,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [2,"The Elder Scrolls V: Skyrim Anniversary Edition","RPG","s",null,16000,95,98,98,489830,"p",[["g","Skyrim",16000,0],["t","Skyrim Mod Trainer",3000,1]]],
+      [3,"Baldur's Gate 3 Deluxe Edition","RPG","s",null,22000,97,98,95,1086940,"p",[["g","Baldur Gate 3",22000,0],["t","Mod Trainer",3200,1]]],
+      [4,"GTA V Enhanced Complete Game","Action-Adventure","s",null,25000,90,99,98,271590,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [5,"The Witcher Complete Trilogy BUNDLE","RPG","b",30000,12000,96,96,92,292030,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Witcher 3",15000,0],["g","Witcher 1",12000,0],["g","Witcher 2",12000,0]]],
+      [6,"Balatro Complete Game","Platformer & Roguelike","s",null,15000,97,95,92,2379780,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [7,"Schedule I Complete Game","Simulation & Strategy","s",null,15000,95,97,92,3164500,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [8,"Elden Ring Complete Deluxe Edition + Sekiro GOTY Edition Bundle","RPG","b",25000,18000,95,98,90,1245620,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Elden Ring",18000,0],["g","Sekiro",18000,0],["t","Elden Mod Trainer",3580,1],["t","Sekiro Mod Trainer",3580,1]]],
+      [9,"PEAK Complete Game","Puzzle, Indie & Co-op","s",null,15000,95,95,92,3527290,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [10,"Lossless Scalling + Wallpaper Engine + Soundpad Bundle PC Original","Software / Non-game","b",35000,15000,95,95,90,431960,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Wallpaper Engine",15000,0],["g","Soundpad",15000,0],["g","Lossless Scaling",15000,0]]],
+      [11,"Forza Horizon 5 Premium Edition","Racing & Sports","s",null,22000,93,97,90,1551360,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [12,"Phasmophobia Complete Game","Horror","s",null,12000,93,95,92,739630,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [13,"Euro Truck Simulator 1 & 2 Ultimate Edition BUNDLE","Simulation & Strategy","b",25000,12000,97,92,90,227300,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Euro Truck 1",12000,0],["g","Euro Truck 2",20000,0]]],
+      [14,"It Takes Two Complete Game","Puzzle, Indie & Co-op","s",null,22000,95,95,88,1426210,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [15,"Undertale x Deltrarune Complete Game BUNDLE","RPG","b",22000,12000,97,95,85,391540,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","Undertale",12000,0],["g","Deltarune",15000,0]]],
+      [16,"Palworld Complete Game","Survival & Sandbox","s",null,15000,85,98,95,1623730,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [17,"R.E.P.O. (REPO) Complete Game Online","Puzzle, Indie & Co-op","s",null,16000,95,92,90,3241660,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [18,"Hogwarts Legacy: Digital Deluxe Edition","RPG","s",null,18000,90,97,90,990080,"p",[["g","Hogwarts Legacy",18000,0],["t","Mod Trainer",3000,1]]],
+      [19,"Cyberpunk 2077: Ultimate Edition","RPG","s",null,18000,90,97,90,1091500,"p",[["g","Cyberpunk 2077",18000,0],["t","Mod Trainer",3000,1]]],
+      [20,"Black Myth: Wukong Digital Deluxe Edition","RPG","s",null,25000,94,97,85,2358720,"p",[["g","Wukong",25000,0],["t","Mod Trainer",3580,1]]],
+      [21,"Hades + Hades II Complete Game BUNDLE","Platformer & Roguelike","b",25000,15000,98,92,85,1145350,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Hades 2",15000,0],["g","Hades 1",15000,0]]],
+      [22,"Plague Inc + Project Zomboid + After Inc BUNDLE","Survival & Sandbox","b",30000,12000,93,90,90,108600,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","After Inc",12000,0],["g","Project Zomboid",12000,0],["g","Plague Inc",12000,0]]],
+      [23,"Left 4 Dead Complete Series BUNDLE","Shooter (FPS)","b",16000,10000,97,90,85,550,"p",[["b","Paket BUNDLE Lengkap",16000,0],["g","Left4Dead 1",10000,0],["g","Left4Dead 2",12000,0]]],
+      [24,"Slay the Spire Collection BUNDLE","Platformer & Roguelike","b",20000,12000,97,90,85,646570,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Slay Spire 1",12000,0],["g","Slay Spire 2",15000,0]]],
+      [25,"Clair Obscur: Expedition 33 Complete Game","RPG","s",null,15000,96,95,80,1903340,"p",[["g","Clair Obscur 33",15000,0],["t","Mod Trainer",3000,1]]],
+      [26,"Forza Horizon 6 Premium Edition","Racing & Sports","s",null,25000,88,95,88,2483190,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [27,"Hollow Knight Complete Collection BUNDLE","Platformer & Roguelike","b",22000,13000,97,92,80,367520,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","Hollow Knight",13000,0],["g","Silksong",16000,0],["t","HK Mod Trainer",3150,1],["t","HK S Mod Trainer",3150,1]]],
+      [28,"Dark Souls Series Complete Edition","RPG","b",35000,16000,95,93,80,374320,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","DS 1",16000,0],["g","DS 2",16000,0],["g","DS 3",16000,0]]],
+      [29,"Battlefield 6 Phantom Edition","Shooter (FPS)","s",null,22000,82,95,92,2807960,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [30,"BALL x PIT Complete Game","Platformer & Roguelike","s",null,12000,93,90,85,2062430,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [31,"Resident Evil Requiem Deluxe Edition","Horror","s",null,25000,92,95,80,3764200,"p",[["g","Requiem",25000,0],["t","Mod Trainer",3600,1]]],
+      [32,"Resident Evil 2 3 4 Remake Gold Deluxe Edition","Horror","b",35000,15000,95,92,80,2050650,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","RE 2",15000,0],["g","RE 3",15000,0],["g","RE 4",15000,0]]],
+      [33,"Persona 5 Royal Complete Game","RPG","s",null,20000,95,92,80,1687950,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [34,"The Elder Scrolls IV: Oblivion Remastered Deluxe Edition + GOTY (2009) BUNDLE","RPG","b",25000,12000,90,92,85,22330,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Remastered",20000,0],["g","GOTY 2009",12000,0]]],
+      [35,"Human Fall Flat Complete Game","Puzzle, Indie & Co-op","s",null,13000,92,90,85,477160,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [36,"Portal Complete Series BUNDLE","Puzzle, Indie & Co-op","b",20000,12000,98,92,75,620,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Portal 1",12000,0],["g","Portal 2",12000,0]]],
+      [37,"Megabonk Complete Game","Platformer & Roguelike","s",null,15000,90,90,85,3405340,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [38,"Forza Horizon 4 Deluxe Edition","Racing & Sports","s",null,20000,93,90,80,1293830,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [39,"Cities: Skylines Complete Series BUNDLE","Simulation & Strategy","b",26000,16000,88,90,85,255710,"p",[["b","Paket BUNDLE Lengkap",26000,0],["g","City Skyline 1",16000,0],["g","City Skyline 2",16000,0]]],
+      [40,"God Of War Complete Series Bundle","Action-Adventure","b",28000,18000,95,90,75,1593500,"p",[["b","Paket BUNDLE Lengkap",28000,0],["g","GOW 1",18000,0],["g","GOW 2",20000,0]]],
+      [41,"BioShock: The Collection Bundle","Shooter (FPS)","b",null,15000,95,90,75,409710,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [42,"Dead Cells: Medley of Pain BUNDLE","Platformer & Roguelike","b",null,18000,95,85,80,588650,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [43,"Fallout Franchise Complete BUNDLE","RPG","b",75000,12000,90,90,80,377160,"p",[["b","Paket BUNDLE Lengkap",75000,0],["g","Fallout 1",12000,0],["g","Fallout 2",12000,0],["g","Fallout 3",15000,0],["g","Fallout 4",15000,0],["g","New Vegas",15000,0],["g","Fallout Tactics",12000,0]]],
+      [44,"S.T.A.L.K.E.R.: COMPLETE BUNDLE","Shooter (FPS)","b",50000,16000,90,90,80,1643320,"p",[["b","Paket BUNDLE Lengkap",50000,0],["g","Shadow Chornobyl",16000,0],["g","Clear Sky",16000,0],["g","Call Prypiat",16000,0],["g","Stalker 2",25000,0]]],
+      [45,"Farming Simulator Complete Franchise","Simulation & Strategy","b",65000,12000,85,90,85,2300320,"p",[["b","Paket BUNDLE Lengkap",65000,0],["g","Farm Sim 25",22000,0],["g","Farm Sim 22",22000,0],["g","Farm Sim 19",18000,0],["g","Farm Sim 17",18000,0],["g","Farm Sim 15",15000,0],["g","Farm Sim 2013",15000,0],["g","Farm Sim 2011",12000,0]]],
+      [46,"Subnautica Ultimate Collection BUNDLE","Survival & Sandbox","b",25000,15000,93,85,80,264710,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Subnautica 1",15000,0],["g","Below Zero",15000,0]]],
+      [47,"Split Fiction Complete Game","Puzzle, Indie & Co-op","s",null,22000,93,85,80,2001120,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [48,"Ready or Not: Digital Deluxe Edition","Shooter (FPS)","s",null,16000,90,88,80,1144200,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [49,"NieR:Automata Game of the YoRHa Edition + NieR Replicant ver.1.22474487139 BUNDLE","RPG","b",28000,18000,92,90,75,524220,"p",[["b","Paket BUNDLE Lengkap",28000,0],["g","Nier Automata",18000,0],["g","Nier Replicant",18000,0]]],
+      [50,"Stellar Blade Complete Edition","Action-Adventure","s",null,25000,92,90,75,3489700,"p",[["g","Stellar Blade",25000,0],["t","Mod Trainer",3600,1]]],
+      [51,"Cuphead & The Delicious Last Course Complete Game","Platformer & Roguelike","s",null,16000,96,90,70,268910,"p",[["g","Cuphead",16000,0],["t","Mod Trainer",3000,1]]],
+      [52,"Assassin's Creed Franchise BUNDLE","Action-Adventure","b",80000,12000,85,92,80,812140,"p",[["b","Paket BUNDLE Lengkap",80000,0],["g","ORIGINS",22000,0],["g","ODISSEY",18000,0],["g","VALLHALLA",22000,0],["g","MIRAGE",20000,0],["g","BLAG FLAG",20000,0],["g","UNITY",16000,0],["g","SYNDICATE",20000,0],["g","AC 1",12000,0],["g","AC 2",12000,0]]],
+      [53,"Ghost of Tsushima DIRECTOR'S CUT","Action-Adventure","s",null,20000,93,88,75,2215430,"p",[["g","Game Utama",20000,0],["t","Mod Trainer",3000,1]]],
+      [54,"Crusader Kings III: Collection BUNDLE","Simulation & Strategy","b",null,25000,92,80,85,1158310,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [55,"Stray Complete Game","Puzzle, Indie & Co-op","s",null,15000,93,90,70,1332010,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [56,"Dying Light Collection Bundle","Survival & Sandbox","b",25000,16000,90,88,75,534380,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","DL 1",16000,0],["g","DL 2",16000,0]]],
+      [57,"OMORI Game + Soundtrack BUNDLE","RPG","b",null,15000,97,85,70,1150690,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [58,"Five Nights at Freddy's FNAF Collection BUNDLE","Horror","b",45000,10000,87,90,75,319510,"p",[["b","Paket BUNDLE Lengkap",45000,0],["g","FNAF 1",10000,0],["g","FNAF 2",10000,0],["g","FNAF 3",10000,0],["g","FNAF 4",10000,0],["g","Sister Location",10000,0],["g","Security Breach",15000,0],["g","Into the Pit",15000,0],["g","Secret Mimic",15000,0]]],
+      [59,"DOOM Classic BUNDLE","Shooter (FPS)","b",30000,10000,95,85,70,2280,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Doom 1 + 2",15000,0],["g","Doom 3",12000,0],["g","Doom 64",10000,0]]],
+      [60,"Plants vs. Zombies GOTY Edition + PopCap Party Pack BUNDLE","Simulation & Strategy","b",null,15000,95,85,70,3590,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [61,"Supermarket Simulator x HELLMART BUNDLE","Simulation & Strategy","b",20000,12000,90,85,75,2670630,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Supermarket Sim",12000,0],["g","Hellmart",12000,0]]],
+      [62,"The Last of Us Part I & Part II Digital Deluxe Edition","Action-Adventure","b",26000,15000,90,85,75,1888930,"p",[["b","Paket BUNDLE Lengkap",26000,0],["g","Last of us 1",15000,0],["g","Last of us 2",18000,0]]],
+      [63,"Overcooked! 1 & 2 Bundle","Puzzle, Indie & Co-op","b",25000,15000,90,85,75,728880,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Overcooked 1",15000,0],["g","Overcooked 2",15000,0]]],
+      [64,"SnowRunner 5Year Anniversary Edition BUNDLE","Simulation & Strategy","b",null,18000,85,85,80,1465360,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [65,"Resident Evil 7 Gold Edition & Village Gold Edition Bundle","Horror","b",22000,15000,93,85,70,1196590,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","RE 7",15000,0],["g","RE 8",15000,0]]],
+      [66,"Lies of P: Overture BUNDLE","RPG","b",null,15000,93,85,70,1627720,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [67,"Dead Space (2023) Deluxe Edition","Horror","s",null,18000,93,85,70,1693980,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [68,"TCG Card Shop Simulator","Simulation & Strategy","s",null,15000,88,85,75,3070070,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [69,"Assassin's Creed Black Flag Resynced Deluxe Edition","Action-Adventure","s",null,22000,85,88,75,242050,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [70,"Batman: Arkham Collection Bundle","Action-Adventure","b",35000,16000,92,85,70,208650,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Arkham Asylum",16000,0],["g","Arkham City",16000,0],["g","Arkham Knight",16000,0]]],
+      [71,"Marvel's SpiderMan Trilogy Digital Deluxe Edition","Action-Adventure","b",38000,16000,92,85,70,1817070,"p",[["b","Paket BUNDLE Lengkap",38000,0],["g","Spider-Man 1",16000,0],["g","Miles Morales",16000,0],["g","Spider-Man 2",22000,0]]],
+      [72,"The Walking Dead – Ultimate Steam Bundle","Visual Novel & Narrative","b",null,20000,92,85,70,1449690,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [73,"Dispatch Complete Edition","Visual Novel & Narrative","s",null,15000,92,85,70,2592160,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [74,"ELDEN RING NIGHTREIGN Deluxe Edition","RPG","s",null,25000,78,90,80,2622380,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [75,"TEKKEN 8 Deluxe Edition","Fighting","s",null,25000,78,90,80,1778820,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [76,"The Henry Stickmin Collection","Puzzle, Indie & Co-op","b",null,15000,96,85,65,1089980,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [77,"Battlefield 1 Revolution Complete Edition","Shooter (FPS)","s",null,16000,87,85,75,1238840,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [78,"Horizon Zero Dawn + Forbidden West Complete Series BUNDLE","Action-Adventure","b",28000,18000,90,85,70,2420110,"p",[["b","Paket BUNDLE Lengkap",28000,0],["g","Horizon 1",18000,0],["g","Horizon 2",18000,0]]],
+      [79,"Halo: Campaign Evolved Premium Edition","Shooter (FPS)","s",null,25000,85,90,70,2806050,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [80,"Tomb Raider: Definitive Survivor Trilogy","Action-Adventure","b",35000,15000,90,85,70,750920,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Tomb Raider GOTY",15000,0],["g","Rise of Tomb Raider",15000,0],["g","Shadow Tomb Raider",15000,0]]],
+      [81,"Gears of War: EDay Premium Edition","Shooter (FPS)","s",null,25000,80,90,75,3010850,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [82,"House Flipper Franchise Bundle","Simulation & Strategy","b",25000,15000,85,85,75,1190970,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","House Flipper 1",15000,0],["g","House Flipper 2",15000,0]]],
+      [83,"Age of Empires IV: Digital Deluxe Edition","Simulation & Strategy","s",null,20000,85,85,75,1466860,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [84,"Resident Evil 4 5 6 Triple Pack Collection Bundle","Horror","b",30000,15000,88,85,70,254700,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","RE 4",15000,0],["g","RE 5",15000,0],["g","RE 6",15000,0]]],
+      [85,"Assassin's Creed Origins Gold Edition","Action-Adventure","s",null,20000,88,85,70,582160,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [86,"Alien: Isolation The Collection","Horror","b",null,20000,92,85,65,214490,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [87,"PowerWash Simulator Complete Series BUNDLE","Simulation & Strategy","b",25000,16000,92,80,70,1290000,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Powerwash 1",16000,0],["g","Powerwash 2",16000,0]]],
+      [88,"DEATH STRANDING Complete Series Digital Deluxe Edition BUNDLE","Action-Adventure","b",25000,15000,90,85,65,1850570,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Death Stranding 1",15000,0],["g","Death Stranding 2",15000,0]]],
+      [89,"Age of Mythology: Retold Premium Edition","Simulation & Strategy","s",null,20000,90,80,70,1934680,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [90,"NARUTO SHIPPUDEN: Ultimate Ninja STORM Legacy BUNDLE","Fighting","b",50000,12000,85,85,70,349040,"p",[["b","Paket BUNDLE Lengkap",50000,0],["g","Ninja Storm 1",12000,0],["g","Ninja Storm 2",12000,0],["g","Ninja Storm 3",12000,0],["g","Ninja Storm 4",15000,0],["g","Storm Connections",15000,0]]],
+      [91,"Starfield Digital Premium Edition","RPG","s",null,15000,72,92,75,1716740,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [92,"CloverPit x Buckshot Roulette It's not Gambling! BUNDLE","Platformer & Roguelike","b",18000,10000,92,80,65,2835570,"p",[["b","Paket BUNDLE Lengkap",18000,0],["g","CloverPit",13000,0],["g","Buckshot Roulette",10000,0]]],
+      [93,"Poppy Playtime Complete Series BUNDLE","Horror","b",30000,10000,82,85,70,1721470,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Chapter 2",10000,0],["g","Chapter 3",10000,0],["g","Chapter 4",10000,0],["g","Chapter 5",10000,0]]],
+      [94,"Assassin's Creed Shadows Premium Edition","Action-Adventure","s",null,22000,78,88,70,3159330,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [95,"Devil May Cry Complete Series Bundle","Action-Adventure","b",45000,12000,90,80,65,601150,"p",[["b","Paket BUNDLE Lengkap",45000,0],["g","DMC HD",13000,0],["g","DMC 4",12000,0],["g","DMC 5",18000,0],["g","DMC Reboot",12000,0]]],
+      [96,"Indiana Jones and the Great Circle: Premium Edition","Action-Adventure","s",null,20000,90,80,65,2677660,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [97,"TEKKEN 7 Definitive Edition","Fighting","s",null,20000,85,80,70,389730,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [98,"Silent Hill F Deluxe Edition + Silent Hill 2 Deluxe Edition Bundle","Horror","b",22000,15000,88,80,65,2124490,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","SH 2",15000,0],["g","SH F",15000,0]]],
+      [99,"Need for Speed Most Wanted Complete Game","Racing & Sports","s",null,20000,88,80,65,1262560,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [100,"Doki Doki Literature Club Plus! + MiSide Supporter Edition BUNDLE","Visual Novel & Narrative","b",20000,12000,92,80,60,1388880,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Miside",12000,0],["g","DDLC+",12000,0]]],
+      [101,"The Exit 8 Complete Game","Horror","s",null,10000,92,80,60,2653790,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [102,"Subnautica 2 Complete Game","Survival & Sandbox","s",null,20000,78,85,70,1962700,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [103,"Road to Vostok Complete Game","Survival & Sandbox","s",null,16000,92,75,65,1963610,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [104,"Anno 1800 Definitive Annoversary","Simulation & Strategy","s",null,25000,92,75,65,916440,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [105,"Inscryption Complete Game","Platformer & Roguelike","s",null,15000,96,75,60,1092790,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [106,"inZOI Complete Game","Simulation & Strategy","s",null,16000,72,90,70,2456740,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [107,"Metro Saga Complete BUNDLE","Shooter (FPS)","b",35000,15000,90,80,60,412020,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","2033 Redux",15000,0],["g","Last Light Redux",15000,0],["g","Exodus",15000,0]]],
+      [108,"Little Nightmares Series Complete Edition","Horror","b",35000,12000,90,80,60,860510,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Little Nightmares 1",12000,0],["g","Little Nightmares 2",15000,0],["g","Little Nightmares 3",18000,0]]],
+      [109,"Detroit Become Human x Heavy Rain x Beyond Two Souls I Quantic Dream Collection Bundle","Visual Novel & Narrative","b",35000,15000,85,85,60,1222140,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Detroit Become Human",15000,0],["g","Heavy Rain",15000,0],["g","Beyond Two Souls",15000,0]]],
+      [110,"DOOM: The Dark Ages Premium Edition","Shooter (FPS)","s",null,25000,85,80,65,3017860,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [111,"Assetto Corsa Ultimate Edition BUNDLE","Racing & Sports","b",null,15000,85,75,70,244210,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [112,"Hotline Miami Collection BUNDLE","Action-Adventure","b",20000,12000,93,75,60,219150,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Hotline Miami 1",12000,0],["g","Hotline Miami 2",15000,0]]],
+      [113,"Mafia: The Old Country Deluxe Edition","Action-Adventure","s",null,22000,88,80,60,1941540,"p",[["g","Mafia Old Country",22000,0],["t","Mod Trainer",3150,1]]],
+      [114,"007 First Light Deluxe Edition","Action-Adventure","s",null,25000,78,85,65,3768760,"p",[["g","007 First Light",25000,0],["t","Mod Trainer",3600,1]]],
+      [115,"Goat Simulators Complete Franchise BUNDLE","Simulation & Strategy","b",35000,16000,82,80,65,265930,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Goat Sim 1",16000,0],["g","Goat Sim Remastered",16000,0],["g","Goat Sim 3",16000,0]]],
+      [116,"Outlast Trinity Bundle","Horror","b",25000,15000,85,80,60,238320,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Outlast 1",15000,0],["g","Outlast 2",15000,0]]],
+      [117,"Nine Sols Deluxe Edition BUNDLE","Platformer & Roguelike","b",null,15000,95,70,60,1809540,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [118,"METAL GEAR SOLID: SNAKE EATER Digital Deluxe Edition","Action-Adventure","s",null,22000,90,75,60,2417610,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [119,"LEGO Batman: Legacy of the Dark Knight Deluxe Edition","Action-Adventure","s",null,25000,85,80,60,2215200,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [120,"METAL GEAR SOLID: MASTER COLLECTION Vol.1 BUNDLE","Action-Adventure","b",35000,16000,80,85,60,2131630,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","MGS 1",16000,0],["g","MGS 2",16000,0],["g","MGS 3",16000,0]]],
+      [121,"The Deus Ex Collection BUNDLE","RPG","b",45000,12000,90,75,60,337000,"p",[["b","Paket BUNDLE Lengkap",45000,0],["g","Human Revolution",12000,0],["g","Mankind Divided",12000,0],["g","Deus Ex GOTY",12000,0],["g","Invisible War",12000,0],["g","The Fall",12000,0]]],
+      [122,"3DMark Complete Pack PC Original Steam","Software / Non-game","b",null,25000,85,75,65,223850,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [123,"Dishonored Definitive Edition","Action-Adventure","s",null,15000,92,75,55,205100,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [124,"Tomb Raider IV-VI Remastered BUNDLE","Action-Adventure","b",25000,15000,90,75,55,2478970,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","1-3 Remastered",15000,0],["g","4-6 Remastered",15000,0]]],
+      [125,"A Plague Tale Complete Series BUNDLE","Action-Adventure","b",30000,13000,90,75,55,1182900,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Innocence",13000,0],["g","Requiem",13000,0],["g","Resonance",18000,0]]],
+      [126,"CONTROL Resonant Digital Deluxe Edition","Action-Adventure","s",null,25000,85,75,60,3669870,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [127,"Resident Evil 1 2 3 OG Trilogy Full Collection","Horror","b",25000,12000,88,75,55,222480,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","RE 1",12000,0],["g","RE 2",12000,0],["g","RE 3",12000,0]]],
+      [128,"DayZ Deluxe Edition","Survival & Sandbox","s",null,15000,70,80,70,221100,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [129,"Sleeping Dogs Complete Edition","Action-Adventure","s",null,16000,90,70,55,307690,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [130,"DREDGE x Still Wakes the Deep BUNDLE","Horror","b",22000,12000,90,70,55,1562430,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","Dredge",12000,0],["g","Still Wakes the Deep",16000,0]]],
+      [131,"Krita PC Original Steam","Software / Non-game","u",null,15000,90,65,60,280680,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [132,"Atomic Heart Ultimate Edition","Shooter (FPS)","s",null,22000,75,80,60,668580,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [133,"eFootball PES 2021 SEASON UPDATE","Racing & Sports","s",null,16000,60,80,75,1259970,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [134,"Hitman Complete Collection BUNDLE","Action-Adventure","b",55000,12000,85,70,55,1659040,"p",[["b","Paket BUNDLE Lengkap",55000,0],["g","World of Assassination",22000,0],["g","Absolution",15000,0],["g","Hitman 2",12000,0],["g","Contracts",12000,0],["g","47 + Blood Money",12000,0]]],
+      [135,"Mortal Kombat X Complete Kombat Pack","Fighting","b",null,18000,85,70,55,307780,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [136,"Watch_Dogs Complete Series BUNDLE","Action-Adventure","b",30000,13000,75,75,60,447040,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Watch Dogs 1",13000,0],["g","Watch Dogs 2",13000,0],["g","Watch Dogs Legion",18000,0]]],
+      [137,"Back 4 Blood Ultimate Edition","Shooter (FPS)","s",null,22000,75,75,60,924970,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [138,"Unpacking + A Little to the Left Bundle","Puzzle, Indie & Co-op","b",null,15000,93,65,50,1135690,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [139,"FEAR Complete Pack BUNDLE","Shooter (FPS)","b",25000,12000,88,70,50,21090,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","FEAR 1",12000,0],["g","FEAR 2",12000,0],["g","FEAR 3",12000,0]]],
+      [140,"GTA 3 San Andreas Vice City Classics Era Complete Game","Action-Adventure","b",22000,15000,65,80,65,1547000,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","GTA 3",15000,0],["g","GTA San Andreas",15000,0],["g","GTA Vice City",15000,0]]],
+      [141,"Hellblade Complete Series Bundle","Action-Adventure","b",25000,15000,87,70,50,414340,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Hellblade 1",15000,0],["g","Hellblade 2",18000,0]]],
+      [142,"Date Everything! Lavish Edition","Visual Novel & Narrative","s",null,18000,92,65,50,2201320,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [143,"Until Dawn Complete Game","Horror","s",null,20000,82,70,55,2172010,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [144,"Battlefield 3 Premium Edition","Shooter (FPS)","s",null,10000,82,70,55,1238820,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [145,"PRAGMATA Deluxe Edition","Action-Adventure","s",null,22000,85,70,50,3357650,"p",[["g","PRAGMATA",22000,0],["t","Mod Trainer",3143,1]]],
+      [146,"Prototype Franchise Pack Complete Game","Action-Adventure","b",25000,15000,80,70,55,10150,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Prototype 1",15000,0],["g","Prototype 2",15000,0]]],
+      [147,"Tom Clancy's Ghost Recon Wildlands Ultimate Gold Year","Shooter (FPS)","s",null,22000,70,75,60,460930,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [148,"Need for Speed Heat Complete Deluxe Edition","Racing & Sports","s",null,18000,78,70,55,1222680,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [149,"Ranch Simulator: Gold Edition Complete BUNDLE","Simulation & Strategy","b",null,16000,78,70,55,1119730,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [150,"Evil Within Series Complete Edition","Horror","b",20000,12000,82,70,50,601430,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","EW 1",12000,0],["g","EW 2",16000,0]]],
+      [151,"CLANNAD Complete Trilogy BUNDLE","Visual Novel & Narrative","b",30000,15000,95,60,45,324160,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Clannad",15000,0],["g","Clannad Side Stories",15000,0],["g","Tomoyo After",15000,0]]],
+      [152,"NBA 2K27 Ultra Edition","Racing & Sports","s",null,25000,40,85,80,4356430,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [153,"Coffee Talk Episode 1 & 2","Visual Novel & Narrative","b",18000,12000,95,60,45,914800,"p",[["b","Paket BUNDLE Lengkap",18000,0],["g","Eps 1",12000,0],["g","Eps 2",12000,0]]],
+      [154,"Sucker for Love Complete Series","Visual Novel & Narrative","b",20000,12000,95,60,45,1742300,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Sucker Love 1",12000,0],["g","Sucker Love 2",12000,0]]],
+      [155,"Fears to Fathom Complete BUNDLE","Horror","b",45000,12000,85,65,50,1671340,"p",[["b","Paket BUNDLE Lengkap",45000,0],["g","Carson House",12000,0],["g","Norwood Hitchhike",12000,0],["g","Ironbark Lookout",16000,0],["g","Woodbury Getaway",16000,0]]],
+      [156,"METAL GEAR SOLID: MASTER COLLECTION Vol.2","Action-Adventure","b",null,18000,80,70,50,3859630,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [157,"LEGO Batman: The Videogame Trilogy BUNDLE","Action-Adventure","b",30000,13000,85,65,50,21000,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Batman 1",13000,0],["g","Batman 2",13000,0],["g","Batman 3",13000,0]]],
+      [158,"Injustice: Gods Among Us Ultimate Edition","Fighting","s",null,15000,85,65,50,242700,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [159,"Bendy Series Bundle","Horror","b",null,15000,85,65,50,622650,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [160,"Muse Dash x Needy Streamer Overload Bundle","Puzzle, Indie & Co-op","b",20000,12000,90,55,55,774171,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Muse Dash",12000,0],["g","Needy Streamer",12000,0]]],
+      [161,"Paralives Complete Game","Simulation & Strategy","s",null,16000,70,75,55,1118520,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [162,"The Blood of Dawnwalker Eclipse Edition","RPG","s",null,18000,70,75,55,3751260,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [163,"Invincible VS Deluxe Edition","Fighting","s",null,22000,75,70,55,2353060,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [164,"Desktop Mate Complete Pack PC Original","Software / Non-game","b",null,18000,85,55,60,3301060,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [165,"VEGAS Pro 23 Steam Edition Steam PC Original","Software / Non-game","u",null,25000,70,70,60,4006040,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [166,"RoadCraft 1Year Anniversary Edition","Simulation & Strategy","s",null,18000,78,65,55,2104890,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [167,"Ultimate Marvel vs. Capcom 3 Complete Game","Fighting","s",null,18000,82,65,50,357190,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [168,"Prince Of Persia Complete Franchise BUNDLE","Action-Adventure","b",50000,15000,85,65,45,2751000,"p",[["b","Paket BUNDLE Lengkap",50000,0],["g","The Lost Crown",20000,0],["g","The Rogue Prince",20000,0],["g","Sands of Time",15000,0],["g","Warrior Within",15000,0],["g","Two Thrones",15000,0],["g","Forgotten Sands",15000,0]]],
+      [169,"Fate/stay night + Fate/hollow Ataraxia Complete Bundle","Visual Novel & Narrative","b",22000,15000,90,60,45,2396980,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","Stay/night",15000,0],["g","Ataraxia",15000,0]]],
+      [170,"MOUSE: P.I. For Hire Digital Deluxe Edition","Shooter (FPS)","s",null,18000,90,60,45,2416450,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [171,"Blasphemous Complete Series Bundle","Platformer & Roguelike","b",16000,10000,85,60,50,2114740,"p",[["b","Paket BUNDLE Lengkap",16000,0],["g","Blasphemous 1",10000,0],["g","Blasphemous 2",13000,0]]],
+      [172,"Dead Rising Deluxe Remaster Digital Deluxe","Action-Adventure","s",null,18000,80,65,50,2526700,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [173,"Hello Neighbor: Trilogy BUNDLE","Horror","b",35000,16000,65,75,55,521890,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Hello Neighbor 1",16000,0],["g","Hello Neighbor 2",16000,0],["g","Hide & Seek",16000,0]]],
+      [174,"Bayonetta Complete Game","Action-Adventure","s",null,12000,88,60,45,460790,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [175,"Streamer Life Simulator Complete Series BUNDLE","Simulation & Strategy","b",20000,13000,82,60,50,2890830,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Streamer Sim 1",13000,0],["g","Streamer Sim 2",13000,0]]],
+      [176,"Easy Delivery Co. Complete Game","Simulation & Strategy","s",null,13000,90,55,45,3293010,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [177,"Ghostrunner Complete Series BUNDLE","Action-Adventure","b",20000,12000,85,60,45,2144740,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Ghostrunner 1",12000,0],["g","Ghostrunner 2",12000,0]]],
+      [178,"Granblue Fantasy: Relink Endless Ragnarok (Special Edition)","RPG","s",null,22000,90,55,45,881020,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [179,"Quarantine Zone x No I'm Not A Human Bundle","Simulation & Strategy","b",25000,16000,85,60,45,3419520,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Quarantine Zone",16000,0],["g","No, I'm Not Human",16000,0]]],
+      [180,"Resident Evil Revelations 1 & 2 Deluxe Double Pack Bundle","Horror","b",null,18000,85,60,45,287290,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [181,"Telltale Batman Shadows Edition BUNDLE","Visual Novel & Narrative","b",25000,15000,80,65,45,498240,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Batman Telltale",15000,0],["g","Enemy Within",15000,0]]],
+      [182,"Slay The Princess x Perfect Tides | Love & Heartache Bundle","Visual Novel & Narrative","b",null,15000,92,55,40,1989270,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [183,"Marvel's Guardians of the Galaxy Complete Game","Action-Adventure","s",null,16000,82,60,45,1088850,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [184,"Wuchang: Fallen Feathers Deluxe Edition","RPG","s",null,20000,72,65,50,2277560,"p",[["g","Wuchang",20000,0],["t","Mod Trainer",3000,1]]],
+      [185,"My Friendly Neighborhood Complete Game","Horror","s",null,15000,90,55,40,1784210,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [186,"Sally Face COMPLETE GAME","Horror","s",null,16000,90,55,40,505730,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [187,"Sifu Complete Deluxe Edition","Action-Adventure","s",null,18000,85,55,45,2138710,"p",[["g","Sifu",18000,0],["t","Mod Trainer",3000,1]]],
+      [188,"Saiko no Sutoka Complete Series","Horror","b",20000,12000,80,60,45,1546860,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Saiko Sutoka 1",12000,0],["g","Saiko Sutoka 2",12000,0]]],
+      [189,"ROUTINE Deluxe Edition BUNDLE","Horror","b",null,13000,80,60,45,606160,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [190,"Angry Birds Space Complete Game","Puzzle, Indie & Co-op","s",null,10000,80,60,45,210550,"p",[["g","Game Utama (Complete)",10000,0]],"https://upload.wikimedia.org/wikipedia/en/0/07/Angry_Birds_Space_logo.png"],
+      [191,"Resident Evil Origins Collection","Horror","b",null,15000,80,60,45,304240,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [192,"Papa Louie Games Deluxe Complete Franchise","Puzzle, Indie & Co-op","b",20000,10000,80,60,45,3259470,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Pizzeria Deluxe",10000,0],["g","Freezeria Deluxe",10000,0],["g","Mocharia Deluxe",10000,0]]],
+      [193,"PC Building Simulator Maxed Out Edition BUNDLE","Simulation & Strategy","b",null,22000,80,60,45,1879590,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [194,"Chilla's Art Complete Pack","Horror","b",55000,15000,80,60,45,1228520,"p",[["b","Paket BUNDLE Lengkap",55000,0],["v","Paket 1 Game",15000,0],["v","Paket 3 Game",25000,0],["v","Paket 6 Game",35000,0]]],
+      [195,"Baby Steps Complete Game","Puzzle, Indie & Co-op","s",null,15000,80,55,50,1281040,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [196,"Eclipsium x Mouthwashing Distorted Realities Bundle Game PC Bundle","Horror","b",18000,12000,88,55,40,2475490,"p",[["b","Paket BUNDLE Lengkap",18000,0],["g","Eclipsium",12000,0],["g","Mouthwashing",12000,0]]],
+      [197,"REANIMAL x INSIDE x LIMBO Bundle","Platformer & Roguelike","b",25000,10000,85,55,40,304430,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","REANIMAL",13000,0],["g","LIMBO",10000,0],["g","INSIDE",10000,0]]],
+      [198,"REPLACED Supporter Edition BUNDLE","Platformer & Roguelike","b",null,13000,80,60,40,1663850,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [199,"NINJA GAIDEN 4 Deluxe Edition","Action-Adventure","s",null,16000,85,55,40,2627260,"p",[["g","Ninja Gaiden 4",16000,0],["t","Mod Trainer",3000,1]]],
+      [200,"Yomawari Series Deluxe Edition BUNDLE","Horror","b",35000,13000,85,55,40,477870,"p",[["b","Paket BUNDLE Lengkap",35000,0],["g","Night Alone",13000,0],["g","Midnight Shadows",13000,0],["g","Lost in the Dark",16000,0]]],
+      [201,"GTFO Complete Game","Shooter (FPS)","s",null,18000,85,50,45,493520,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [202,"SILENT HILL: Townfall Deluxe Edition","Horror","s",null,22000,70,65,45,1636440,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [203,"Internet Cafe Simulator Complete Series BUNDLE","Simulation & Strategy","b",25000,15000,70,60,50,1500400,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Internet Cafe 1",15000,0],["g","Internet Cafe 2",16000,0]]],
+      [204,"MediBang Paint for Desktop Steam PC Original","Software / Non-game","u",null,20000,85,45,50,1349500,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [205,"MARVEL vs. CAPCOM Fighting Collection: Arcade Classics Complete Game","Fighting","b",null,22000,82,55,40,2634890,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [206,"FATAL FRAME / PROJECT ZERO Bundle Digital Deluxe Edition","Horror","b",20000,12000,82,55,40,1732190,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Mask Lunar",12000,0],["g","Maiden Black Water",12000,0]]],
+      [207,"inKONBINI: One Store. Many Stories Digital Deluxe Edition","Simulation & Strategy","s",null,15000,85,50,40,2723430,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [208,"FATAL FRAME II: Crimson Butterfly REMAKE Digital Deluxe Edition","Horror","s",null,18000,80,55,40,3920610,"p",[["g","FF 2 Remake",18000,0],["t","Mod Trainer",3000,1]]],
+      [209,"GoGo Town! Complete Edition","Simulation & Strategy","s",null,12000,85,50,40,2185050,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [210,"Beast of Reincarnation Deluxe Edition","RPG","s",null,22000,70,60,45,2001760,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [211,"Fable Anniversary Complete Edition","RPG","s",null,18000,78,55,40,288470,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [212,"Mortal Shell I & II Complete Series","RPG","b",22000,13000,78,55,40,1110910,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","Mortal Shell 1",13000,0],["g","Mortal Shell 2",15000,0]]],
+      [213,"TAISHO x ALICE Game Complete Set Bundle","Horror","b",null,15000,85,50,35,1056200,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [214,"Five Hearts Under One Roof Franchise Pack BUNDLE","Visual Novel & Narrative","b",30000,18000,90,45,35,3021100,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Episode 1",18000,0],["g","Episode 2",18000,0]]],
+      [215,"The Quarry Complete Deluxe Edition","Horror","s",null,18000,75,55,40,1577120,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [216,"Party Hard Complete Collector's Edition","Puzzle, Indie & Co-op","s",null,15000,80,50,40,356570,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [217,"Directive 8020 Deluxe Edition","Horror","s",null,16000,75,55,40,2255370,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [218,"A Space For The Unbound + When The Past Was Around BUNDLE","Visual Novel & Narrative","b",18000,12000,90,45,30,1574820,"p",[["b","Paket BUNDLE Lengkap",18000,0],["g","A Space Unbound",12000,0],["g","When The Past Around",12000,0]]],
+      [219,"Pamali: Indonesian Folklore Horror Complete Game","Horror","s",null,15000,85,45,35,845740,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [220,"Bright Memory Collection BUNDLE","Shooter (FPS)","b",20000,12000,80,50,35,1196830,"p",[["b","Paket BUNDLE Lengkap",20000,0],["g","Bright Memory",12000,0],["g","Bright Memory Infinite",12000,0]]],
+      [221,"Spider-Man: Shattered Dimensions","Action-Adventure","s",null,18000,75,55,35,231990,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [222,"MARVEL Tōkon: Fighting Souls Ultimate Edition","Fighting","s",null,20000,70,55,40,3787240,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [223,"Big Walk Complete Game","Puzzle, Indie & Co-op","s",null,13000,80,45,40,1478500,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [224,"Crime Scene Cleaner & The Official Soundtrack BUNDLE","Simulation & Strategy","b",null,16000,80,45,40,1040200,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [225,"Crosshair X Complete Edition PC Original Steam","Software / Non-game","u",null,12000,80,40,45,1366800,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [226,"I Have No Mouth and I Must Scream","Visual Novel & Narrative","s",null,10000,85,45,30,245390,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [227,"Yunyun Syndrome!? Rhythm Psychosis Complete Deluxe Edition BUNDLE","Puzzle, Indie & Co-op","b",null,15000,80,45,35,2914150,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [228,"Feeding Frenzy 2 Deluxe Edition","Puzzle, Indie & Co-op","s",null,10000,80,45,35,3390,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [229,"Welcome to the Game Complete Series BUNDLE","Horror","b",30000,10000,70,50,40,720250,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","Welcome to Game 1",10000,0],["g","Welcome to Game 2",13000,0],["g","Welcome to Game 3",13000,0],["g","Scrutinized",13000,0]]],
+      [230,"7 Days to End with You Complete Game","Visual Novel & Narrative","s",null,12000,85,40,30,1859280,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [231,"Heartworm Complete Game","Horror","s",null,15000,85,40,30,2140330,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [232,"LOLLIPOP CHAINSAW RePOP Complete Pack BUNDLE","Action-Adventure","b",null,18000,70,50,35,2658450,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [233,"Hell is Us – Deluxe Edition","Action-Adventure","s",null,18000,65,50,40,1620730,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [234,"Megastore Simulator Complete Game","Simulation & Strategy","s",null,15000,75,40,40,3819640,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [235,"Mall Simulator Complete Game","Simulation & Strategy","s",null,12000,70,45,40,3180150,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [236,"Forza Motorsport Premium Edition","Racing & Sports","s",null,15000,50,60,45,2440510,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [237,"IMSCARED Complete Edition","Horror","s",null,10000,80,40,30,577230,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [238,"Dead as Disco Superfan BUNDLE","Action-Adventure","b",null,15000,75,45,30,3404260,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [239,"BrokenLore: DON’T LIE","Horror","s",null,13000,80,40,30,3886200,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [240,"Aka Manto Complete Game","Horror","s",null,13000,80,40,30,1130620,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [241,"Mortal Kombat: Legacy Kollection","Fighting","s",null,20000,70,45,35,3133060,"p",[["g","Game Utama (Complete)",20000,0]]],
+      [242,"Digimon World: Next Order Complete Game","RPG","s",null,15000,75,40,35,1530160,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [243,"ACTION GAME MAKER Complete Edition PC Original Steam","Software / Non-game","u",null,22000,70,45,35,2987180,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [244,"BUNNY GARDEN Complete Series","Visual Novel & Narrative","b",40000,18000,70,45,35,2654470,"p",[["b","Paket BUNDLE Lengkap",40000,0],["g","Bunny Garden 1",18000,0],["g","Bunny Garden 2",20000,0],["g","Merry Bunny Garden",18000,0]]],
+      [245,"DreadOut Complete Series Collection BUNDLE","Horror","b",30000,12000,78,40,30,945710,"p",[["b","Paket BUNDLE Lengkap",30000,0],["g","DreadOut 1",12000,0],["g","Keepers of the Dark",12000,0],["g","DreadOut 2",15000,0]]],
+      [246,"Hollowbody Complete Game","Horror","s",null,15000,75,40,30,2123640,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [247,"Bookshop Simulator Complete Game","Simulation & Strategy","s",null,16000,70,40,35,3467040,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [248,"DayZ Frostline Complete Game","Survival & Sandbox","s",null,18000,50,55,40,2968040,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [249,"Marvel vs. Capcom: Infinite Deluxe Edition","Fighting","s",null,22000,50,55,40,493840,"p",[["g","Game Utama (Complete)",22000,0]]],
+      [250,"Goodnight Universe x Before Your Eyes In a Blink Bundle","Puzzle, Indie & Co-op","b",25000,15000,80,35,25,1082430,"p",[["b","Paket BUNDLE Lengkap",25000,0],["g","Goodnight Universe",15000,0],["g","Before Your Eyes",15000,0]]],
+      [251,"Fears to Fathom Scratch Creek Online","Horror","s",null,16000,70,40,30,4121170,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [252,"DEAD OR ALIVE 6 Last Round Complete Edition","Fighting","s",null,18000,65,40,35,838380,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [253,"AI Limit Deluxe Edition","RPG","s",null,16000,55,50,35,2407270,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [254,"Dino Crisis 1 & 2 Complete Edition","Horror","b",16000,12000,75,35,25,4249130,"p",[["b","Paket BUNDLE Lengkap",16000,0],["g","Dino Crisis 1",12000,0],["g","Dino Crisis 2",12000,0]]],
+      [255,"How to Fish Complete Edition","Simulation & Strategy","s",null,10000,65,40,30,4001890,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [256,"BloodRayne: Terminal Cut Bundle","Action-Adventure","b",null,15000,65,40,30,1373510,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [257,"BLACK SOULS Complete Series Bundle","RPG","b",null,15000,75,30,25,3755860,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [258,"Digimon Survive Complete Edition","RPG","s",null,15000,65,35,30,871980,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [259,"Lucius Collection Complete BUNDLE","Horror","b",45000,16000,60,40,30,290830,"p",[["b","Paket BUNDLE Lengkap",45000,0],["g","Lucius 1",16000,0],["g","Lucius 2",16000,0],["g","Lucius 3",16000,0],["g","Lucius Demake",16000,0]]],
+      [260,"Hachishaku Complete Game","Horror","s",null,16000,75,30,20,3572580,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [261,"Summer's Heartbeat Deluxe Edition (Includes All DLCs)","Visual Novel & Narrative","s",null,18000,75,30,20,4179020,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [262,"The House Always Wins Deluxe Edition BUNDLE","Puzzle, Indie & Co-op","b",null,16000,80,25,20,3412160,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [263,"MECCHA CHAMELEON Complete Online Game","Puzzle, Indie & Co-op","s",null,13000,70,30,25,4704690,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [264,"Mahou Arms Digital Deluxe Edition BUNDLE","Action-Adventure","b",null,16000,70,30,25,1158000,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [265,"A Quiet Place: The Road Ahead Complete Game","Horror","s",null,18000,55,40,30,2233120,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [266,"Photomaly Complete Game","Horror","s",null,13000,70,25,20,4286120,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [267,"Don't FOOL ME, Beauties! Complete Edition","Visual Novel & Narrative","s",null,18000,70,25,20,3516180,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [268,"Dead end Exit 8 Complete Game","Horror","s",null,12000,70,25,20,2780270,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [269,"PIGFACE Complete Game","Horror","s",null,16000,70,25,20,3341650,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [270,"Boba Cafe Simulator Complete Edition","Simulation & Strategy","s",null,13000,70,25,20,3683770,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [271,"The Ice Cream Shop Complete Game","Simulation & Strategy","s",null,10000,70,25,20,4064960,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [272,"MOTORSLICE Complete Game","Racing & Sports","s",null,15000,70,25,20,2830030,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [273,"Labyrinth Of The Demon King Complete Game","RPG","s",null,15000,70,25,20,1804010,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [274,"DrainSim Complete Game","Simulation & Strategy","s",null,10000,70,20,25,2963800,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [275,"ReStory Supporter Edition BUNDLE","Puzzle, Indie & Co-op","b",null,16000,75,20,15,3812600,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [276,"Bloody Spell Complete Edition","Horror","s",null,15000,65,25,20,1023000,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [277,"Wolf Mate Complete Game","Visual Novel & Narrative","s",null,18000,70,20,15,3604030,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [278,"Rubinite Complete BUNDLE","Puzzle, Indie & Co-op","b",null,16000,70,20,15,1845250,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [279,"Who's at the door? Complete Game","Horror","s",null,10000,70,20,15,3690010,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [280,"Together BnB: Emily Heartbeat Complete BUNDLE","Visual Novel & Narrative","b",null,16000,70,20,15,1273400,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [281,"Troublemaker Complete Series","Puzzle, Indie & Co-op","b",22000,12000,60,25,20,1498740,"p",[["b","Paket BUNDLE Lengkap",22000,0],["g","TroubleMaker 1",12000,0],["g","TroubleMaker 2",15000,0]]],
+      [282,"WaterPark Simulator Complete Game","Simulation & Strategy","s",null,10000,60,25,20,3293260,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [283,"Beauties and the Stranded Complete Edition","Visual Novel & Narrative","s",null,18000,65,20,15,3828610,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [284,"Desktop Explorer Complete Edition","Software / Non-game","u",null,13000,70,15,15,2527160,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [285,"Dead Reset Complete Edition","Shooter (FPS)","s",null,16000,65,20,15,1346840,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [286,"Esports Manager 2026 Complete Game","Racing & Sports","s",null,13000,55,25,20,2749950,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [287,"DragonSword : Awakening Deluxe Edition BUNDLE","RPG","b",null,25000,55,25,20,4570720,"p",[["g","Game Utama (Complete)",25000,0]]],
+      [288,"Dark Siren Complete Pack","Horror","b",null,18000,60,20,15,1575450,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [289,"Puck's Pixelizer Complete Edition","Software / Non-game","u",null,16000,65,15,15,4469370,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [290,"Barro Complete Collection","Puzzle, Indie & Co-op","b",null,12000,65,15,12,618140,"p",[["g","Game Utama (Complete)",12000,0]]],
+      [291,"Scarlet Skips","Visual Novel & Narrative","s",null,10000,60,15,15,4513480,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [292,"DIVE or DIE Children of Rain Complete Edition","Puzzle, Indie & Co-op","s",null,10000,60,15,15,3590290,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [293,"Boxing Simulator Complete Game","Racing & Sports","s",null,16000,55,20,15,2548440,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [294,"Dinoblade Complete Edition","Action-Adventure","s",null,18000,60,15,12,3440070,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [295,"Global Rescue Complete Game","Simulation & Strategy","s",null,13000,60,15,12,2873660,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [296,"Lunar Eclipse Complete Game","Puzzle, Indie & Co-op","s",null,15000,60,12,10,2953480,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [297,"MOLE Complete Edition","Puzzle, Indie & Co-op","s",null,16000,60,12,10,2191280,"p",[["g","Game Utama (Complete)",16000,0]]],
+      [298,"Sin Spire Complete Game","Horror","s",null,18000,60,12,10,3221770,"p",[["g","Game Utama (Complete)",18000,0]]],
+      [299,"Gurei Complete Game","Horror","s",null,13000,60,12,10,2191280,"p",[["g","Game Utama (Complete)",13000,0]]],
+      [300,"Vampire Mansion Complete Game","Horror","s",null,15000,60,12,10,2280520,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [301,"Ruined Nurse Full Game","Horror","s",null,15000,55,15,10,2785280,"p",[["g","Game Utama (Complete)",15000,0]]],
+      [302,"Ball Scratch Simulator","Simulation & Strategy","s",null,10000,60,10,8,4951590,"p",[["g","Game Utama (Complete)",10000,0]]],
+      [303,"[PREMIUM] KOLEKSI 200.000+ GAMES LIBRARY STEAM FULL DLC & UPDATES","Software / Non-game","u",null,175000,85,80,85,593110,"p",[["g","Paket Akses Library Lengkap",175000,0]],"https://cdn.akamai.steamstatic.com/store/home/store_home_share.jpg"],
+      [304,"[EXCLUSIVE] KOLEKSI BUNDLE 50 GAMES PC STEAM ORIGINAL","Software / Non-game","b",50000,35000,85,78,80,593110,"p",[["v","Paket 25 Game",35000,0],["b","Paket 50 Game",50000,0]],"https://cdn.akamai.steamstatic.com/store/home/store_home_share.jpg"]
+    ];
+
+    function slugify(str) {
+      return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    }
+
+    function hydrateSeedProducts() {
+      return RAW_GAMES.map(g => {
+        const [row, title, genre, tCode, bundlePrice, minPrice, rating, popularity, playtime, steamAppId, stCode, pArr, customImg] = g;
+        const typeMap = { s: 'single_game', b: 'bundle_pack', u: 'software_utility' };
+        const catMap = { g: 'base_game', b: 'bundle_price', t: 'addon_trainer', v: 'variant_option' };
+        return {
+          id: `prod-${String(row).padStart(3, '0')}`,
+          sourceRow: row,
+          slug: slugify(title),
+          title,
+          genre,
+          productType: typeMap[tCode] || 'single_game',
+          bundlePrice: bundlePrice || null,
+          minPrice: minPrice || 0,
+          rating: Number(rating) || 0,
+          popularity: Number(popularity) || 0,
+          playtime: Number(playtime) || 0,
+          steamAppId: steamAppId || null,
+          coverImage: customImg || null,
+          status: stCode === 'd' ? 'draft' : 'published',
+          availability: 'available',
+          prices: (pArr || []).map((p, idx) => ({
+            id: `pr-${row}-${idx + 1}`,
+            category: catMap[p[0]] || 'base_game',
+            label: p[1],
+            amount: Number(p[2]) || 0,
+            excludedFromMin: Boolean(p[3])
+          }))
+        };
+      });
+    }
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & RANKING ENGINE
+    // =========================================================================
+    const STORAGE_KEY = 'kantin_pixel_final_v1';
+    let STATE = loadState();
+    let IS_ADMIN_AUTH = sessionStorage.getItem('kp_admin_auth') === '1';
+    let CATALOG_FILTER = { search: '', genre: 'ALL', tier: 'ALL', type: 'ALL', sort: 'rank' };
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && Array.isArray(parsed.products) && parsed.products.length > 0) {
+            return parsed;
+          }
+        }
+      } catch (e) {}
+      return {
+        settings: JSON.parse(JSON.stringify(DEFAULT_SETTINGS)),
+        products: hydrateSeedProducts()
+      };
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(STATE));
+      } catch (e) {}
+    }
+
+    function computeRankedProducts(includeDraft = false) {
+      const w = STATE.settings.weights;
+      const t = STATE.settings.tiers;
+      const list = STATE.products
+        .filter(p => includeDraft || p.status === 'published')
+        .map(p => {
+          const score = Number(((p.rating * w.rating) + (p.popularity * w.popularity) + (p.playtime * w.playtime)).toFixed(1));
+          let tier = 'D';
+          if (score >= t.S) tier = 'S';
+          else if (score >= t.A) tier = 'A';
+          else if (score >= t.B) tier = 'B';
+          else if (score >= t.C) tier = 'C';
+          const validPrices = (p.prices || []).filter(pr => !pr.excludedFromMin && pr.amount > 0).map(pr => pr.amount);
+          const computedMin = validPrices.length ? Math.min(...validPrices) : (p.minPrice || 0);
+          return { ...p, score, tier, displayPrice: computedMin };
+        });
+
+      list.sort((a, b) => b.score - a.score || b.rating - a.rating || a.sourceRow - b.sourceRow);
+      const genreCounters = {};
+      list.forEach((item, idx) => {
+        item.rank = idx + 1;
+        genreCounters[item.genre] = (genreCounters[item.genre] || 0) + 1;
+        item.genreRank = genreCounters[item.genre];
+      });
+      return list;
+    }
+
+    // =========================================================================
+    // 4. STEAM / WEB MULTI-CDN COVER ENGINE (TANPA ILUSTRASI KARTUN)
+    // =========================================================================
+    function getSteamCandidateUrls(product) {
+      const urls = [];
+      if (product.coverImage && product.coverImage.trim()) {
+        urls.push(product.coverImage.trim());
+      }
+      if (product.steamAppId) {
+        const id = product.steamAppId;
+        urls.push(
+          `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
+          `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/header.jpg`,
+          `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/capsule_616x353.jpg`,
+          `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/library_600x900.jpg`,
+          `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/library_hero.jpg`,
+          `https://steamcdn-a.akamaihd.net/steam/apps/${id}/header.jpg`
+        );
+      }
+      return urls;
+    }
+
+    function renderCoverHTML(product, extraClass = '') {
+      const urls = getSteamCandidateUrls(product);
+      const safeTitle = product.title.replace(/"/g, '&quot;');
+      const safeGenre = (product.genre || 'PC Game').replace(/"/g, '&quot;');
+      if (urls.length > 0) {
+        const primary = urls[0];
+        const fallbacks = encodeURIComponent(JSON.stringify(urls.slice(1)));
+        return `
+          <img
+            src="${primary}"
+            alt="${safeTitle}"
+            loading="lazy"
+            decoding="async"
+            data-fallbacks="${fallbacks}"
+            data-title="${safeTitle}"
+            data-genre="${safeGenre}"
+            onerror="handleCoverError(this)"
+            class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105 ${extraClass}"
+          />
+        `;
+      }
+      return renderCleanBannerFallback(safeTitle, safeGenre);
+    }
+
+    function handleCoverError(img) {
+      try {
+        const list = JSON.parse(decodeURIComponent(img.dataset.fallbacks || '[]'));
+        if (list.length > 0) {
+          const next = list.shift();
+          img.dataset.fallbacks = encodeURIComponent(JSON.stringify(list));
+          img.src = next;
+          return;
+        }
+      } catch (e) {}
+      if (img.parentElement) {
+        img.parentElement.innerHTML = renderCleanBannerFallback(img.dataset.title || 'Game PC', img.dataset.genre || 'Steam Original');
+      }
+    }
+
+    function renderCleanBannerFallback(title, genre) {
+      return `
+        <div class="w-full h-full flex flex-col justify-between p-4 bg-gradient-to-br from-slate-900 via-obsidian to-slate-950 border-b border-borderDark">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30">${genre}</span>
+            <span class="text-[10px] font-mono text-amber-400">KANTIN PIXEL</span>
+          </div>
+          <div class="font-extrabold text-sm text-white leading-snug line-clamp-2">${title}</div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. HELPERS (FORMATTER, BADGE, SHOPEE & WHATSAPP LINKS)
+    // =========================================================================
+    function formatRp(num) {
+      return 'Rp ' + Number(num || 0).toLocaleString('id-ID');
+    }
+
+    function getTierBadge(tier) {
+      const map = {
+        S: 'bg-amber-400/20 text-amber-300 border-amber-400/40',
+        A: 'bg-sky-400/20 text-sky-300 border-sky-400/40',
+        B: 'bg-emerald-400/20 text-emerald-300 border-emerald-400/40',
+        C: 'bg-slate-400/20 text-slate-300 border-slate-500/40',
+        D: 'bg-rose-400/20 text-rose-300 border-rose-500/40'
+      };
+      return `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-extrabold border ${map[tier] || map.C}">TIER ${tier}</span>`;
+    }
+
+    function getShopeeSearchUrl(title) {
+      const base = (STATE.settings.shopeeUrl || 'https://shopee.co.id/kantinpixel').replace(/\/$/, '');
+      const cleanQuery = encodeURIComponent(title.replace(/Complete Game|Digital Deluxe Edition|BUNDLE/gi, '').trim());
+      return `${base}?keyword=${cleanQuery}`;
+    }
+
+    function getWhatsAppOrderUrl(title, variantLabel = '') {
+      const wa = STATE.settings.whatsappNumber || '628777404816';
+      const msg = `Halo Kantin Pixel! Saya mau order:\n• Game: ${title}${variantLabel ? `\n• Varian: ${variantLabel}` : ''}\nApakah ready?`;
+      return `https://wa.me/${wa}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function showToast(msg, type = 'info') {
+      const box = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const color = type === 'success' ? 'border-emerald-500/50 bg-emerald-950/90 text-emerald-200' : 'border-sky-500/50 bg-surface/95 text-slate-100';
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl border ${color} shadow-xl text-xs font-semibold backdrop-blur-md transition-all`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 300); }, 2800);
+    }
+
+    // =========================================================================
+    // 6. PRODUCT CARD & MODAL RENDERER
+    // =========================================================================
+    function renderProductCard(p) {
+      const isBundle = p.productType === 'bundle_pack';
+      return `
+        <div class="group bg-surface border border-borderDark hover:border-sky-500/40 rounded-2xl overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-1 shadow-lg">
+          <div class="relative aspect-video bg-obsidian overflow-hidden cursor-pointer" onclick="openProductModal('${p.id}')">
+            ${renderCoverHTML(p)}
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-black/30 opacity-90"></div>
+            <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-black/80 backdrop-blur-md border border-white/10 font-mono text-[11px] font-bold text-white">#${p.rank}</span>
+              ${getTierBadge(p.tier)}
+            </div>
+            ${isBundle ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-amber-500 text-slate-950 text-[10px] font-extrabold uppercase tracking-wider shadow">BUNDLE</span>` : ''}
+            <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[11px] text-slate-300">
+              <span class="truncate max-w-[70%] bg-black/70 px-2 py-0.5 rounded">${p.genre}</span>
+              <span class="font-mono font-bold text-sky-300 bg-black/70 px-1.5 py-0.5 rounded">Skor ${p.score}</span>
+            </div>
+          </div>
+
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div>
+              <h3 onclick="openProductModal('${p.id}')" class="font-bold text-sm text-white group-hover:text-sky-300 transition line-clamp-2 cursor-pointer leading-snug">
+                ${p.title}
+              </h3>
+            </div>
+
+            <div class="pt-2 border-t border-borderDark/80 flex items-end justify-between gap-2">
+              <div>
+                <div class="text-[10px] uppercase tracking-wider text-slate-400">${isBundle && p.bundlePrice ? 'Harga Paket Bundle' : 'Mulai Dari'}</div>
+                <div class="font-mono font-extrabold text-base text-amber-300">${formatRp(p.bundlePrice || p.displayPrice)}</div>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="openProductModal('${p.id}')" class="px-2.5 py-1.5 rounded-lg bg-obsidian hover:bg-surfaceHover border border-borderDark text-xs font-semibold text-slate-200 transition">
+                  Detail
+                </button>
+                <a href="${getShopeeSearchUrl(p.title)}" target="_blank" rel="noopener" title="Beli di Shopee Kantin Pixel" class="px-2.5 py-1.5 rounded-lg bg-shopee hover:bg-orange-600 text-white text-xs font-bold transition">
+                  Shopee
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function openProductModal(id) {
+      const list = computeRankedProducts(true);
+      const p = list.find(item => item.id === id);
+      if (!p) return;
+
+      const gameItems = p.prices.filter(pr => pr.category === 'base_game');
+      const totalStandalone = gameItems.reduce((sum, item) => sum + item.amount, 0);
+      const savings = (p.bundlePrice && totalStandalone > p.bundlePrice) ? (totalStandalone - p.bundlePrice) : 0;
+
+      const modalBody = document.getElementById('product-modal-body');
+      modalBody.innerHTML = `
+        <div class="relative aspect-video bg-obsidian overflow-hidden">
+          ${renderCoverHTML(p)}
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+          <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/75 border border-white/15 text-white flex items-center justify-center hover:bg-rose-600 transition">✕</button>
+          <div class="absolute bottom-4 left-6 right-6">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded bg-black/80 border border-white/10 font-mono text-xs font-bold text-white">Rank #${p.rank} Global</span>
+              ${getTierBadge(p.tier)}
+              <span class="px-2.5 py-0.5 rounded bg-sky-500/20 border border-sky-500/30 text-sky-300 text-xs font-semibold">${p.genre}</span>
+              ${p.steamAppId ? `<span class="px-2 py-0.5 rounded bg-slate-800/90 text-slate-300 font-mono text-[11px]">Steam AppID: ${p.steamAppId}</span>` : ''}
+            </div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">${p.title}</h2>
+          </div>
+        </div>
+
+        <div class="p-6 space-y-6">
+          <!-- Metrics -->
+          <div class="grid grid-cols-4 gap-2.5 text-center">
+            <div class="p-3 rounded-xl bg-obsidian border border-borderDark">
+              <div class="text-[10px] uppercase text-slate-400">Skor Total</div>
+              <div class="font-mono font-extrabold text-lg text-amber-300">${p.score}</div>
+            </div>
+            <div class="p-3 rounded-xl bg-obsidian border border-borderDark">
+              <div class="text-[10px] uppercase text-slate-400">Rating</div>
+              <div class="font-mono font-bold text-base text-sky-300">${p.rating}/100</div>
+            </div>
+            <div class="p-3 rounded-xl bg-obsidian border border-borderDark">
+              <div class="text-[10px] uppercase text-slate-400">Popularitas</div>
+              <div class="font-mono font-bold text-base text-emerald-300">${p.popularity}/100</div>
+            </div>
+            <div class="p-3 rounded-xl bg-obsidian border border-borderDark">
+              <div class="text-[10px] uppercase text-slate-400">Playtime</div>
+              <div class="font-mono font-bold text-base text-purple-300">${p.playtime}/100</div>
+            </div>
+          </div>
+
+          ${savings > 0 ? `
+            <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-between text-xs">
+              <span class="text-emerald-300 font-semibold">Hemat Paket Bundle dibanding beli satuan (${formatRp(totalStandalone)}):</span>
+              <span class="font-mono font-extrabold text-sm text-emerald-400">Hemat ${formatRp(savings)}!</span>
+            </div>
+          ` : ''}
+
+          <!-- Daftar Varian & Harga -->
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Pilihan Paket / Edisi Tersedia</h4>
+            <div class="space-y-2">
+              ${p.prices.map(pr => `
+                <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-obsidian border border-borderDark">
+                  <div>
+                    <div class="font-semibold text-sm text-white">${pr.label}</div>
+                    <div class="text-[11px] text-slate-400">${pr.category === 'bundle_price' ? 'Paket Lengkap Semua Seri' : pr.category === 'addon_trainer' ? 'Add-on / Mod Trainer' : 'Game PC Original'}</div>
+                  </div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="font-mono font-extrabold text-sm text-amber-300">${formatRp(pr.amount)}</span>
+                    <a href="${getWhatsAppOrderUrl(p.title, pr.label)}" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white border border-emerald-500/30 text-xs font-bold transition">
+                      Order WA
+                    </a>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            <a href="${getShopeeSearchUrl(p.title)}" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-shopee hover:bg-orange-600 text-white font-extrabold text-sm shadow-lg shadow-orange-600/25 transition">
+              <span>Checkout di Shopee Kantin Pixel ↗</span>
+            </a>
+            <a href="${getWhatsAppOrderUrl(p.title)}" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm transition">
+              <span>Tanya / Order via WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById('product-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 7. PAGES ROUTER
+    // =========================================================================
+    function navigateTo(path) {
+      window.location.hash = '#' + path;
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function quickFocusSearch() {
+      navigateTo('/katalog');
+      setTimeout(() => {
+        const input = document.getElementById('catalog-search-input');
+        if (input) input.focus();
+      }, 80);
+    }
+
+    function renderHome() {
+      const ranked = computeRankedProducts(false);
+      const tierS = ranked.filter(p => p.tier === 'S').slice(0, 8);
+      const bundles = ranked.filter(p => p.productType === 'bundle_pack' && p.bundlePrice).slice(0, 4);
+      const genres = [...new Set(ranked.map(p => p.genre))];
+
+      return `
+        <!-- HERO SECTION -->
+        <section class="hero-grid border-b border-borderDark">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+            <div class="flex flex-col lg:flex-row items-center gap-10">
+              <div class="flex-1 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-borderDark text-xs font-semibold text-sky-300 mb-5">
+                  <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                  <span>Official Web Catalog • Shopee: shopee.co.id/kantinpixel</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-4">
+                  ${STATE.settings.storeTagline}
+                </h1>
+                <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                  ${STATE.settings.storeSubtitle}
+                </p>
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                  <a href="${STATE.settings.shopeeUrl}" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-shopee hover:bg-orange-600 text-white font-extrabold text-sm shadow-lg shadow-orange-600/25 transition">
+                    Belanja di Shopee Kantin Pixel ↗
+                  </a>
+                  <a href="#/katalog" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-amber-400 text-slate-950 font-extrabold text-sm hover:opacity-95 transition">
+                    Jelajahi ${ranked.length} Katalog Game
+                  </a>
+                  <a href="#/bundle" class="px-5 py-3.5 rounded-xl bg-surface hover:bg-surfaceHover border border-borderDark text-white font-bold text-sm transition">
+                    Lihat Paket Bundle
+                  </a>
+                </div>
+              </div>
+
+              <!-- Pixel D-Pad Emblem Card -->
+              <div class="w-full max-w-xs sm:max-w-sm shrink-0">
+                <div class="bg-black/90 border border-slate-800 rounded-3xl p-6 text-center shadow-2xl relative overflow-hidden">
+                  <div class="w-36 h-36 mx-auto mb-4">
+                    ${getPixelDpadSVG()}
+                  </div>
+                  <div class="font-extrabold text-xl tracking-wide bg-gradient-to-r from-sky-300 via-white to-amber-300 bg-clip-text text-transparent uppercase">
+                    KANTIN PIXEL
+                  </div>
+                  <div class="text-xs text-slate-400 mt-1">PC &amp; Steam Original Game Store</div>
+                  <div class="grid grid-cols-3 gap-2 mt-5 pt-4 border-t border-slate-800/90 text-center">
+                    <div>
+                      <div class="font-mono font-extrabold text-base text-sky-300">${ranked.length}</div>
+                      <div class="text-[10px] text-slate-400 uppercase">Total Item</div>
+                    </div>
+                    <div>
+                      <div class="font-mono font-extrabold text-base text-amber-300">${ranked.filter(p => p.tier === 'S').length}</div>
+                      <div class="text-[10px] text-slate-400 uppercase">Tier S</div>
+                    </div>
+                    <div>
+                      <div class="font-mono font-extrabold text-base text-emerald-300">Rp 10rb</div>
+                      <div class="text-[10px] text-slate-400 uppercase">Mulai Dari</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TOP TIER S GAMES -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14">
+          <div class="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Pilihan Terbaik Gamer</span>
+              <h2 class="text-2xl font-extrabold text-white mt-1">Top Ranking Tier S</h2>
+            </div>
+            <a href="#/ranking" class="text-xs font-bold text-sky-400 hover:text-sky-300">Lihat Semua Ranking →</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            ${tierS.map(renderProductCard).join('')}
+          </div>
+        </section>
+
+        <!-- BUNDLE HEMAT -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14">
+          <div class="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Lebih Hemat Banyak Game</span>
+              <h2 class="text-2xl font-extrabold text-white mt-1">Paket Bundle Populer</h2>
+            </div>
+            <a href="#/bundle" class="text-xs font-bold text-amber-400 hover:text-amber-300">Semua Paket Bundle →</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            ${bundles.map(renderProductCard).join('')}
+          </div>
+        </section>
+
+        <!-- GENRE QUICK EXPLORE -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14">
+          <div class="mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Kategori</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">Jelajahi Berdasarkan Genre</h2>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            ${genres.map(g => {
+              const count = ranked.filter(p => p.genre === g).length;
+              return `
+                <button onclick="CATALOG_FILTER.genre='${g.replace(/'/g, "\\'")}'; navigateTo('/katalog')" class="p-4 rounded-2xl bg-surface hover:bg-surfaceHover border border-borderDark hover:border-sky-500/40 text-left transition">
+                  <div class="font-bold text-sm text-white line-clamp-1">${g}</div>
+                  <div class="text-xs text-slate-400 mt-1 font-mono">${count} Produk</div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderCatalog() {
+      const ranked = computeRankedProducts(false);
+      const genres = ['ALL', ...new Set(ranked.map(p => p.genre))];
+
+      let filtered = ranked.filter(p => {
+        if (CATALOG_FILTER.genre !== 'ALL' && p.genre !== CATALOG_FILTER.genre) return false;
+        if (CATALOG_FILTER.tier !== 'ALL' && p.tier !== CATALOG_FILTER.tier) return false;
+        if (CATALOG_FILTER.type !== 'ALL' && p.productType !== CATALOG_FILTER.type) return false;
+        if (CATALOG_FILTER.search.trim()) {
+          const q = CATALOG_FILTER.search.toLowerCase();
+          const inTitle = p.title.toLowerCase().includes(q);
+          const inPrices = p.prices.some(pr => pr.label.toLowerCase().includes(q));
+          if (!inTitle && !inPrices) return false;
+        }
+        return true;
+      });
+
+      if (CATALOG_FILTER.sort === 'price_asc') filtered.sort((a, b) => (a.bundlePrice || a.displayPrice) - (b.bundlePrice || b.displayPrice));
+      else if (CATALOG_FILTER.sort === 'price_desc') filtered.sort((a, b) => (b.bundlePrice || b.displayPrice) - (a.bundlePrice || a.displayPrice));
+      else if (CATALOG_FILTER.sort === 'rating') filtered.sort((a, b) => b.rating - a.rating);
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Katalog Lengkap Kantin Pixel</h1>
+              <p class="text-sm text-slate-400 mt-1">Menampilkan <span class="text-sky-300 font-bold">${filtered.length}</span> dari ${ranked.length} game &amp; software PC original.</p>
+            </div>
+            <a href="${STATE.settings.shopeeUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-shopee hover:bg-orange-600 text-white text-xs font-extrabold self-start transition">
+              <span>Kunjungi Shopee Official ↗</span>
+            </a>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="bg-surface border border-borderDark rounded-2xl p-4 mb-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            <input id="catalog-search-input" type="text" value="${CATALOG_FILTER.search}" oninput="CATALOG_FILTER.search=this.value; refreshRoute()" placeholder="Cari judul game / seri..." class="lg:col-span-2 px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderDark text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            <select onchange="CATALOG_FILTER.genre=this.value; refreshRoute()" class="px-3 py-2.5 rounded-xl bg-obsidian border border-borderDark text-sm text-slate-200">
+              ${genres.map(g => `<option value="${g}" ${CATALOG_FILTER.genre === g ? 'selected' : ''}>${g === 'ALL' ? 'Semua Genre' : g}</option>`).join('')}
+            </select>
+            <select onchange="CATALOG_FILTER.tier=this.value; refreshRoute()" class="px-3 py-2.5 rounded-xl bg-obsidian border border-borderDark text-sm text-slate-200">
+              <option value="ALL" ${CATALOG_FILTER.tier === 'ALL' ? 'selected' : ''}>Semua Tier (S–D)</option>
+              <option value="S" ${CATALOG_FILTER.tier === 'S' ? 'selected' : ''}>Tier S (88+)</option>
+              <option value="A" ${CATALOG_FILTER.tier === 'A' ? 'selected' : ''}>Tier A (75–87.9)</option>
+              <option value="B" ${CATALOG_FILTER.tier === 'B' ? 'selected' : ''}>Tier B (60–74.9)</option>
+              <option value="C" ${CATALOG_FILTER.tier === 'C' ? 'selected' : ''}>Tier C (40–59.9)</option>
+              <option value="D" ${CATALOG_FILTER.tier === 'D' ? 'selected' : ''}>Tier D (&lt;40)</option>
+            </select>
+            <select onchange="CATALOG_FILTER.sort=this.value; refreshRoute()" class="px-3 py-2.5 rounded-xl bg-obsidian border border-borderDark text-sm text-slate-200">
+              <option value="rank" ${CATALOG_FILTER.sort === 'rank' ? 'selected' : ''}>Urutkan: Ranking Tertinggi</option>
+              <option value="price_asc" ${CATALOG_FILTER.sort === 'price_asc' ? 'selected' : ''}>Harga: Termurah</option>
+              <option value="price_desc" ${CATALOG_FILTER.sort === 'price_desc' ? 'selected' : ''}>Harga: Termahal</option>
+              <option value="rating" ${CATALOG_FILTER.sort === 'rating' ? 'selected' : ''}>Rating Tertinggi</option>
+            </select>
+          </div>
+
+          ${filtered.length === 0 ? `
+            <div class="text-center py-16 bg-surface border border-borderDark rounded-2xl">
+              <p class="text-slate-400 text-sm mb-3">Tidak ada game yang cocok dengan filter pencarianmu.</p>
+              <button onclick="CATALOG_FILTER={search:'',genre:'ALL',tier:'ALL',type:'ALL',sort:'rank'}; refreshRoute()" class="px-4 py-2 rounded-lg bg-sky-500 text-slate-950 font-bold text-xs">Reset Filter</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${filtered.map(renderProductCard).join('')}
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    function renderGenreHub() {
+      const ranked = computeRankedProducts(false);
+      const genres = [...new Set(ranked.map(p => p.genre))];
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-12">
+          <div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Katalog Berdasarkan Genre</h1>
+            <p class="text-sm text-slate-400 mt-1">Pilih genre favoritmu untuk melihat daftar game terbaik di tiap kategori.</p>
+          </div>
+          ${genres.map(g => {
+            const items = ranked.filter(p => p.genre === g);
+            return `
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <h2 class="text-xl font-extrabold text-white">${g} <span class="text-xs font-mono text-sky-400 ml-2">(${items.length} item)</span></h2>
+                  <button onclick="CATALOG_FILTER.genre='${g.replace(/'/g, "\\'")}'; navigateTo('/katalog')" class="text-xs font-bold text-amber-400 hover:underline">Lihat Semua →</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  ${items.slice(0, 4).map(renderProductCard).join('')}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </section>
+      `;
+    }
+
+    function renderRanking() {
+      const ranked = computeRankedProducts(false);
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+          <div class="mb-6">
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Leaderboard Ranking Game Kantin Pixel</h1>
+            <p class="text-sm text-slate-400 mt-1">Dihitung otomatis dari bobot Rating (${Math.round(STATE.settings.weights.rating*100)}%), Popularitas (${Math.round(STATE.settings.weights.popularity*100)}%), dan Playtime (${Math.round(STATE.settings.weights.playtime*100)}%).</p>
+          </div>
+
+          <div class="bg-surface border border-borderDark rounded-2xl overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-borderDark bg-obsidian/80 text-[11px] uppercase tracking-wider text-slate-400">
+                    <th class="py-3.5 px-4">Rank</th>
+                    <th class="py-3.5 px-4">Game</th>
+                    <th class="py-3.5 px-4">Genre</th>
+                    <th class="py-3.5 px-4 text-center">Tier</th>
+                    <th class="py-3.5 px-4 text-right">Skor</th>
+                    <th class="py-3.5 px-4 text-right">Harga</th>
+                    <th class="py-3.5 px-4 text-right">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-borderDark text-sm">
+                  ${ranked.map(p => `
+                    <tr class="hover:bg-surfaceHover/60 transition">
+                      <td class="py-3 px-4 font-mono font-bold text-slate-300">#${p.rank}</td>
+                      <td class="py-3 px-4">
+                        <div class="flex items-center gap-3">
+                          <div class="w-16 h-10 rounded-lg overflow-hidden bg-obsidian shrink-0">
+                            ${renderCoverHTML(p)}
+                          </div>
+                          <button onclick="openProductModal('${p.id}')" class="font-bold text-white hover:text-sky-300 text-left line-clamp-1">${p.title}</button>
+                        </div>
+                      </td>
+                      <td class="py-3 px-4 text-xs text-slate-400">${p.genre}</td>
+                      <td class="py-3 px-4 text-center">${getTierBadge(p.tier)}</td>
+                      <td class="py-3 px-4 text-right font-mono font-bold text-sky-300">${p.score}</td>
+                      <td class="py-3 px-4 text-right font-mono font-bold text-amber-300">${formatRp(p.bundlePrice || p.displayPrice)}</td>
+                      <td class="py-3 px-4 text-right">
+                        <a href="${getShopeeSearchUrl(p.title)}" target="_blank" rel="noopener" class="inline-block px-3 py-1.5 rounded-lg bg-shopee hover:bg-orange-600 text-white text-xs font-bold">Shopee</a>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderBundles() {
+      const ranked = computeRankedProducts(false).filter(p => p.productType === 'bundle_pack');
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+          <div class="mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Paket Koleksi Lengkap</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Semua Paket Bundle Hemat (${ranked.length})</h1>
+            <p class="text-sm text-slate-400 mt-1">Beli paket lengkap satu franchise sekaligus dengan harga jauh lebih hemat dibanding beli satuan.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            ${ranked.map(renderProductCard).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderContact() {
+      return `
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+          <div class="bg-surface border border-borderDark rounded-3xl p-8 sm:p-10 text-center">
+            <div class="w-24 h-24 mx-auto mb-4 bg-black rounded-2xl border border-slate-800 p-2">
+              ${getPixelDpadSVG()}
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Hubungi ${STATE.settings.storeName}</h1>
+            <p class="text-slate-400 text-sm sm:text-base max-w-xl mx-auto mt-2 mb-8">
+              Pemesanan otomatis dan aman tersedia langsung di toko Shopee resmi kami, atau hubungi admin via WhatsApp untuk tanya stok &amp; spesifikasi PC.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl mx-auto">
+              <a href="${STATE.settings.shopeeUrl}" target="_blank" rel="noopener" class="p-5 rounded-2xl bg-shopee/15 hover:bg-shopee/25 border border-shopee/40 text-left transition">
+                <div class="text-xs font-bold uppercase tracking-wider text-orange-300">Official Marketplace</div>
+                <div class="text-lg font-extrabold text-white mt-1">Shopee Kantin Pixel</div>
+                <div class="text-xs text-slate-300 mt-1 font-mono">shopee.co.id/kantinpixel ↗</div>
+              </a>
+              <a href="https://wa.me/${STATE.settings.whatsappNumber}" target="_blank" rel="noopener" class="p-5 rounded-2xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-left transition">
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-300">Fast Response Chat</div>
+                <div class="text-lg font-extrabold text-white mt-1">WhatsApp Admin</div>
+                <div class="text-xs text-slate-300 mt-1 font-mono">${STATE.settings.whatsappDisplay} ↗</div>
+              </a>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 8. ADMIN PANEL (CRUD + EXCEL IMPORT/EXPORT + SETTINGS)
+    // =========================================================================
+    function renderAdmin() {
+      if (!IS_ADMIN_AUTH) {
+        return `
+          <section class="max-w-md mx-auto px-4 pt-16">
+            <div class="bg-surface border border-borderDark rounded-2xl p-6 text-center">
+              <div class="w-16 h-16 mx-auto mb-3 bg-black rounded-2xl border border-slate-800 p-1.5">${getPixelDpadSVG()}</div>
+              <h1 class="text-xl font-extrabold text-white">Login Admin Kantin Pixel</h1>
+              <p class="text-xs text-slate-400 mt-1 mb-5">Masukkan PIN Admin untuk mengelola katalog game, gambar cover, dan pengaturan toko.</p>
+              <input id="admin-pin-input" type="password" placeholder="PIN (default: admin123)" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderDark text-sm text-white mb-3 text-center" />
+              <div class="flex gap-2">
+                <button onclick="loginAdmin()" class="flex-1 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-sm transition">Masuk Admin</button>
+                <button onclick="IS_ADMIN_AUTH=true; sessionStorage.setItem('kp_admin_auth','1'); refreshRoute()" class="px-4 py-2.5 rounded-xl bg-obsidian border border-borderDark text-xs font-semibold text-slate-300 hover:text-white">Akses Cepat</button>
+              </div>
+            </div>
+          </section>
+        `;
+      }
+
+      const ranked = computeRankedProducts(true);
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h1 class="text-2xl font-extrabold text-white">Dashboard Admin Kantin Pixel</h1>
+              <p class="text-xs text-slate-400 mt-1">Kelola ${ranked.length} produk, ganti URL gambar cover Steam/Web, atau import/export Excel.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="openEditProductModal()" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs">+ Tambah Game</button>
+              <button onclick="exportExcel()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs">Export Excel (.xlsx)</button>
+              <button onclick="resetToDefault()" class="px-4 py-2 rounded-xl bg-rose-600/20 hover:bg-rose-600 text-rose-300 hover:text-white border border-rose-500/30 font-bold text-xs">Reset Data Awal</button>
+            </div>
+          </div>
+
+          <!-- Store Settings -->
+          <div class="bg-surface border border-borderDark rounded-2xl p-5 grid grid-cols-1 sm:grid-cols-4 gap-3">
+            <div>
+              <label class="text-[11px] text-slate-400 block mb-1">Nama Toko</label>
+              <input id="set-store-name" value="${STATE.settings.storeName}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-xs text-white" />
+            </div>
+            <div>
+              <label class="text-[11px] text-slate-400 block mb-1">Link Toko Shopee</label>
+              <input id="set-shopee-url" value="${STATE.settings.shopeeUrl}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-xs text-white" />
+            </div>
+            <div>
+              <label class="text-[11px] text-slate-400 block mb-1">Nomor WhatsApp (628...)</label>
+              <input id="set-wa-num" value="${STATE.settings.whatsappNumber}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-xs text-white" />
+            </div>
+            <div class="flex items-end">
+              <button onclick="saveStoreSettings()" class="w-full py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs">Simpan Pengaturan</button>
+            </div>
+          </div>
+
+          <!-- Product Management Table -->
+          <div class="bg-surface border border-borderDark rounded-2xl overflow-hidden">
+            <div class="p-4 border-b border-borderDark flex items-center justify-between">
+              <input id="admin-filter-q" oninput="filterAdminTable(this.value)" placeholder="Filter judul atau Steam AppID..." class="w-full max-w-sm px-3.5 py-2 rounded-xl bg-obsidian border border-borderDark text-xs text-white" />
+              <span class="text-xs text-slate-400 font-mono">Total: ${ranked.length} item</span>
+            </div>
+            <div class="overflow-x-auto max-h-[600px]">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead class="sticky top-0 bg-obsidian border-b border-borderDark text-slate-400 uppercase">
+                  <tr>
+                    <th class="py-3 px-4">Cover &amp; Judul</th>
+                    <th class="py-3 px-4">Genre</th>
+                    <th class="py-3 px-4">Steam AppID</th>
+                    <th class="py-3 px-4">Harga Utama</th>
+                    <th class="py-3 px-4">Skor / Tier</th>
+                    <th class="py-3 px-4 text-right">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-table-body" class="divide-y divide-borderDark">
+                  ${ranked.map(p => `
+                    <tr class="admin-row hover:bg-surfaceHover/50" data-search="${(p.title + ' ' + (p.steamAppId || '') + ' ' + p.genre).toLowerCase()}">
+                      <td class="py-2.5 px-4">
+                        <div class="flex items-center gap-3">
+                          <div class="w-14 h-9 rounded overflow-hidden bg-obsidian shrink-0">${renderCoverHTML(p)}</div>
+                          <span class="font-bold text-white line-clamp-1">${p.title}</span>
+                        </div>
+                      </td>
+                      <td class="py-2.5 px-4 text-slate-400">${p.genre}</td>
+                      <td class="py-2.5 px-4 font-mono text-sky-300">${p.steamAppId || '-'}</td>
+                      <td class="py-2.5 px-4 font-mono text-amber-300">${formatRp(p.bundlePrice || p.displayPrice)}</td>
+                      <td class="py-2.5 px-4 font-mono">${p.score} (${p.tier})</td>
+                      <td class="py-2.5 px-4 text-right space-x-1">
+                        <button onclick="openEditProductModal('${p.id}')" class="px-2.5 py-1 rounded bg-sky-500/20 text-sky-300 hover:bg-sky-500 hover:text-slate-950 font-bold">Edit</button>
+                        <button onclick="deleteProduct('${p.id}')" class="px-2.5 py-1 rounded bg-rose-500/20 text-rose-300 hover:bg-rose-500 hover:text-white font-bold">Hapus</button>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function loginAdmin() {
+      const val = document.getElementById('admin-pin-input').value;
+      if (val === 'admin123' || val === 'kantinpixel') {
+        IS_ADMIN_AUTH = true;
+        sessionStorage.setItem('kp_admin_auth', '1');
+        showToast('Berhasil masuk sebagai Admin Kantin Pixel', 'success');
+        refreshRoute();
+      } else {
+        showToast('PIN salah! Gunakan admin123', 'error');
+      }
+    }
+
+    function filterAdminTable(q) {
+      const term = q.toLowerCase();
+      document.querySelectorAll('.admin-row').forEach(tr => {
+        tr.style.display = tr.dataset.search.includes(term) ? '' : 'none';
+      });
+    }
+
+    function saveStoreSettings() {
+      STATE.settings.storeName = document.getElementById('set-store-name').value.trim() || 'Kantin Pixel';
+      STATE.settings.shopeeUrl = document.getElementById('set-shopee-url').value.trim() || 'https://shopee.co.id/kantinpixel';
+      STATE.settings.whatsappNumber = document.getElementById('set-wa-num').value.trim() || '628777404816';
+      STATE.settings.whatsappDisplay = STATE.settings.whatsappNumber.replace(/^62/, '0');
+      saveState();
+      syncChromeBranding();
+      showToast('Pengaturan toko disimpan!', 'success');
+    }
+
+    function openEditProductModal(id = null) {
+      const existing = id ? STATE.products.find(p => p.id === id) : null;
+      const p = existing || {
+        id: 'prod-' + Date.now(),
+        sourceRow: STATE.products.length + 1,
+        title: '',
+        genre: 'Action-Adventure',
+        productType: 'single_game',
+        bundlePrice: null,
+        minPrice: 15000,
+        rating: 85,
+        popularity: 80,
+        playtime: 75,
+        steamAppId: '',
+        coverImage: '',
+        status: 'published',
+        prices: [{ id: 'pr-new-1', category: 'base_game', label: 'Game Utama (Complete)', amount: 15000, excludedFromMin: false }]
+      };
+
+      const modalBody = document.getElementById('product-modal-body');
+      modalBody.innerHTML = `
+        <div class="p-6 space-y-4">
+          <div class="flex items-center justify-between border-b border-borderDark pb-3">
+            <h3 class="text-lg font-extrabold text-white">${existing ? 'Edit Produk' : 'Tambah Game Baru'}</h3>
+            <button onclick="closeModal()" class="text-slate-400 hover:text-white">✕</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="sm:col-span-2">
+              <label class="text-slate-400 block mb-1">Judul Game / Bundle</label>
+              <input id="ed-title" value="${p.title.replace(/"/g, '&quot;')}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white" />
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Genre</label>
+              <input id="ed-genre" value="${p.genre}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white" />
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Tipe Produk</label>
+              <select id="ed-type" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white">
+                <option value="single_game" ${p.productType === 'single_game' ? 'selected' : ''}>Single Game</option>
+                <option value="bundle_pack" ${p.productType === 'bundle_pack' ? 'selected' : ''}>Bundle Pack</option>
+                <option value="software_utility" ${p.productType === 'software_utility' ? 'selected' : ''}>Software / Non-game</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Steam AppID (Otomatis Tarik Cover Steam)</label>
+              <input id="ed-appid" type="number" value="${p.steamAppId || ''}" placeholder="Contoh: 2358720" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white font-mono" />
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Harga Utama / Bundle (Rp)</label>
+              <input id="ed-price" type="number" value="${p.bundlePrice || p.minPrice || 15000}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white font-mono" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="text-slate-400 block mb-1">Custom Cover Image URL (Opsional — dari SteamDB / Web)</label>
+              <input id="ed-cover" value="${p.coverImage || ''}" placeholder="https://..." class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white font-mono" />
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Rating (0–100)</label>
+              <input id="ed-rating" type="number" value="${p.rating}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white font-mono" />
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Popularitas (0–100)</label>
+              <input id="ed-pop" type="number" value="${p.popularity}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white font-mono" />
+            </div>
+            <div>
+              <label class="text-slate-400 block mb-1">Playtime Score (0–100)</label>
+              <input id="ed-play" type="number" value="${p.playtime}" class="w-full px-3 py-2 rounded-lg bg-obsidian border border-borderDark text-white font-mono" />
+            </div>
+          </div>
+          <div class="flex justify-end gap-2 pt-3 border-t border-borderDark">
+            <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-obsidian text-slate-300 text-xs font-bold">Batal</button>
+            <button onclick="saveEditedProduct('${p.id}', ${Boolean(existing)})" class="px-5 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-extrabold">Simpan Produk</button>
+          </div>
+        </div>
+      `;
+      const modal = document.getElementById('product-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function saveEditedProduct(id, isEdit) {
+      const title = document.getElementById('ed-title').value.trim();
+      if (!title) return showToast('Judul wajib diisi!', 'error');
+      const genre = document.getElementById('ed-genre').value.trim() || 'Action-Adventure';
+      const productType = document.getElementById('ed-type').value;
+      const appIdRaw = document.getElementById('ed-appid').value.trim();
+      const steamAppId = appIdRaw ? Number(appIdRaw) : null;
+      const priceVal = Number(document.getElementById('ed-price').value) || 15000;
+      const coverImage = document.getElementById('ed-cover').value.trim() || null;
+      const rating = Number(document.getElementById('ed-rating').value) || 80;
+      const popularity = Number(document.getElementById('ed-pop').value) || 80;
+      const playtime = Number(document.getElementById('ed-play').value) || 80;
+
+      if (isEdit) {
+        const idx = STATE.products.findIndex(p => p.id === id);
+        if (idx !== -1) {
+          STATE.products[idx] = {
+            ...STATE.products[idx],
+            title, genre, productType, steamAppId, coverImage, rating, popularity, playtime,
+            minPrice: priceVal,
+            bundlePrice: productType === 'bundle_pack' ? priceVal : null
+          };
+          if (STATE.products[idx].prices.length > 0) {
+            STATE.products[idx].prices[0].amount = priceVal;
+          }
+        }
+      } else {
+        STATE.products.unshift({
+          id,
+          sourceRow: STATE.products.length + 1,
+          slug: slugify(title),
+          title, genre, productType,
+          bundlePrice: productType === 'bundle_pack' ? priceVal : null,
+          minPrice: priceVal,
+          rating, popularity, playtime,
+          steamAppId, coverImage,
+          status: 'published',
+          availability: 'available',
+          prices: [{ id: 'pr-' + Date.now(), category: 'base_game', label: 'Game Utama (Complete)', amount: priceVal, excludedFromMin: false }]
+        });
+      }
+
+      saveState();
+      closeModal();
+      showToast('Data produk berhasil disimpan!', 'success');
+      refreshRoute();
+    }
+
+    function deleteProduct(id) {
+      if (!confirm('Hapus produk ini dari katalog Kantin Pixel?')) return;
+      STATE.products = STATE.products.filter(p => p.id !== id);
+      saveState();
+      showToast('Produk dihapus.', 'info');
+      refreshRoute();
+    }
+
+    function exportExcel() {
+      if (typeof XLSX === 'undefined') return showToast('Library Excel belum siap.', 'error');
+      const ranked = computeRankedProducts(true);
+      const rows = ranked.map(p => ({
+        Rank: p.rank,
+        Tier: p.tier,
+        Skor: p.score,
+        Judul_Game: p.title,
+        Genre: p.genre,
+        Tipe: p.productType,
+        Harga_Utama: p.bundlePrice || p.displayPrice,
+        Steam_AppID: p.steamAppId || '',
+        Rating: p.rating,
+        Popularitas: p.popularity,
+        Playtime: p.playtime
+      }));
+      const ws = XLSX.utils.json_to_sheet(rows);
+      const wb = XLSX.utils.book_new();
+      XLSX.utils.book_append_sheet(wb, ws, 'Katalog_Kantin_Pixel');
+      XLSX.writeFile(wb, 'Katalog_Kantin_Pixel_Final.xlsx');
+      showToast('File Excel berhasil diunduh!', 'success');
+    }
+
+    function resetToDefault() {
+      if (!confirm('Kembalikan seluruh data katalog ke pengaturan awal Kantin Pixel?')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      STATE = loadState();
+      syncChromeBranding();
+      showToast('Data katalog direset ke versi awal.', 'success');
+      refreshRoute();
+    }
+
+    // =========================================================================
+    // 9. BOOTSTRAP & ROUTING
+    // =========================================================================
+    function syncChromeBranding() {
+      document.getElementById('nav-logo-box').innerHTML = getPixelDpadSVG();
+      document.getElementById('footer-logo-box').innerHTML = getPixelDpadSVG();
+      document.getElementById('nav-store-name').textContent = STATE.settings.storeName.toUpperCase();
+      document.getElementById('footer-store-name').textContent = STATE.settings.storeName;
+      document.getElementById('footer-copy-name').textContent = STATE.settings.storeName;
+      document.getElementById('footer-branch-info').textContent = `Toko Resmi: ${STATE.settings.branchName}`;
+      document.getElementById('nav-shopee-btn').href = STATE.settings.shopeeUrl;
+      document.getElementById('footer-shopee-link').href = STATE.settings.shopeeUrl;
+      document.getElementById('footer-wa-link').href = `https://wa.me/${STATE.settings.whatsappNumber}`;
+      document.getElementById('footer-wa-display').textContent = STATE.settings.whatsappDisplay;
+    }
+
+    function refreshRoute() {
+      const hash = (window.location.hash || '#/').replace(/^#/, '') || '/';
+      document.querySelectorAll('.nav-link').forEach(a => {
+        if (a.dataset.nav === hash) {
+          a.classList.add('bg-surface', 'text-sky-300', 'font-bold');
+        } else {
+          a.classList.remove('bg-surface', 'text-sky-300', 'font-bold');
+        }
+      });
+
+      const root = document.getElementById('app-root');
+      if (hash === '/katalog') root.innerHTML = renderCatalog();
+      else if (hash === '/genre') root.innerHTML = renderGenreHub();
+      else if (hash === '/ranking') root.innerHTML = renderRanking();
+      else if (hash === '/bundle') root.innerHTML = renderBundles();
+      else if (hash === '/kontak') root.innerHTML = renderContact();
+      else if (hash === '/admin') root.innerHTML = renderAdmin();
+      else root.innerHTML = renderHome();
+    }
+
+    window.addEventListener('hashchange', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      refreshRoute();
+    });
+
+    syncChromeBranding();
+    refreshRoute();
+  </script>
+</body>
+</html>
